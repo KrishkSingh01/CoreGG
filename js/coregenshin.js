@@ -3106,12 +3106,44 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             
         };
 
+        function characterHashSlug(char) {
+            const stableId = char && (char.id || char.name);
+            return String(stableId || '')
+                .normalize('NFKD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLowerCase()
+                .trim()
+                .replace(/[^a-z0-9]+/g, '-')
+                .replace(/^-+|-+$/g, '');
+        }
+
+        function characterFromHash(hash = window.location.hash) {
+            const value = String(hash || '').replace(/^#/, '');
+            if (!value || value.toLowerCase() === 'materials' || value.toLowerCase() === 'builds') return null;
+
+            const legacyMatch = value.match(/^character=(.*)$/i);
+            let requested;
+            try {
+                requested = decodeURIComponent(legacyMatch ? legacyMatch[1] : value).trim().toLowerCase();
+            } catch (_) {
+                return null;
+            }
+            if (!requested) return null;
+
+            return characters.find((char) => {
+                const id = characterHashSlug(char);
+                const name = String(char.name || '').trim().toLowerCase();
+                const nameSlug = name.replace(/\s+/g, '-');
+                return requested === id || requested === name || requested === nameSlug;
+            }) || null;
+        }
+
         function openModal(char, skipHistory) {
             const bgClass = char.rarity === 5 ? 'bg-5star' : 'bg-4star';
             const rgbColor = hexToRgb(char.elementColor);
+            const charSlug = characterHashSlug(char);
             if (!skipHistory) {
-                const charSlug = encodeURIComponent(char.name.toLowerCase().replace(/\s+/g, '-'));
-                const newHash = '#character=' + charSlug;
+                const newHash = '#' + encodeURIComponent(charSlug);
                 if (window.location.hash !== newHash) {
                     try {
                         history.pushState({ modalOpen: true, character: char.name }, '', newHash);
@@ -3120,6 +3152,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                     }
                 }
             }
+            modalOverlay.dataset.characterSlug = charSlug;
             
             const statsRows = [...(char.stats || []), ...(publishingStatGuidance[char.name] || [])].map(stat => `
                 <tr class="stat-tr">
@@ -3404,10 +3437,11 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
 
         function closeModal(skipHistory) {
             modalOverlay.classList.remove('active');
+            modalOverlay.dataset.characterSlug = '';
             document.body.style.overflow = '';
-            if (!skipHistory && window.location.hash.startsWith('#character=')) {
+            if (!skipHistory && characterFromHash()) {
                 try {
-                    history.pushState(null, '', window.location.pathname + window.location.search);
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
                 } catch (_) {
                     window.location.hash = '';
                 }
@@ -3428,20 +3462,42 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         });
 
         function checkHashForModal() {
-            const match = window.location.hash.match(/#character=([^&]+)/i);
-            if (match) {
-                const charSlug = decodeURIComponent(match[1]).toLowerCase();
-                const found = characters.find(c => c.name.toLowerCase().replace(/\s+/g, '-') === charSlug || c.name.toLowerCase() === charSlug);
-                if (found) {
-                    openModal(found, true);
-                    return;
+            const currentHash = window.location.hash;
+            const found = characterFromHash(currentHash);
+            if (found) {
+                const canonicalHash = '#' + encodeURIComponent(characterHashSlug(found));
+                if (currentHash !== canonicalHash) {
+                    try {
+                        history.replaceState(history.state, '', window.location.pathname + window.location.search + canonicalHash);
+                    } catch (_) {
+                        window.location.hash = canonicalHash;
+                    }
                 }
+                if (!modalOverlay.classList.contains('active') || modalOverlay.dataset.characterSlug !== characterHashSlug(found)) {
+                    openModal(found, true);
+                }
+                return;
             }
+
             if (modalOverlay.classList.contains('active')) {
                 closeModal(true);
             }
+
+            let fragmentTarget = null;
+            if (currentHash) {
+                try { fragmentTarget = document.getElementById(decodeURIComponent(currentHash.slice(1))); }
+                catch (_) { fragmentTarget = null; }
+            }
+            if (currentHash && currentHash !== '#materials' && currentHash !== '#builds' && !fragmentTarget) {
+                try {
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
+                } catch (_) {
+                    window.location.hash = '';
+                }
+            }
         }
         window.addEventListener('popstate', checkHashForModal);
+        window.addEventListener('hashchange', checkHashForModal);
         checkHashForModal();
 
         // Columbina materials calculator and C1-to-C2 video transition.

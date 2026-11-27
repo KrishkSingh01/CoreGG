@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Minecraft Java Edition version archive, snapshots, release history, and CoreGG's locally readable update summaries.">
+  <meta name="theme-color" content="#0b111b">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>Minecraft Java Version Archive | CoreGG</title>
+  <link rel="canonical" href="https://coregg.pages.dev/minecraft/java-archive">
+  <link rel="stylesheet" href="../archive.css">
+</head>
+<body class="edition-java" data-edition="Java" data-data-url="./data/versions.json">
+  <div class="archive-shell">
+    <header class="topbar">
+      <a class="brand" href="../../index.html" aria-label="CoreGG home">CoreGG</a>
+      <nav class="topnav" aria-label="Java archive navigation">
+        <span class="edition-label">Java Version Archive</span>
+        <a href="../../coreminecraft.html">Java guide</a>
+        <a href="../bedrock-archive/">Bedrock archive</a>
+        <a href="../../index.html">Home</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">CoreGG · Independent Java library</p>
+          <h1 id="page-title">Minecraft Java Edition Archive</h1>
+          <p class="hero-intro">Explore Java releases and development builds in their own searchable history. Each entry separates locally written notes from official source references, so unavailable details are never guessed.</p>
+        </div>
+        <figure class="hero-image">
+          <img src="../../minecraft-images/mining.png" alt="A Minecraft player mining underground near diamond ore" width="1280" height="720" fetchpriority="high">
+          <figcaption>Image: Xbox México, <a href="https://commons.wikimedia.org/wiki/File:Screenshot_of_a_player_mining_for_diamonds_in_Minecraft.png" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 3.0.</figcaption>
+        </figure>
+      </section>
+      <section class="latest-card" aria-label="Latest stable Java version">
+        <span class="latest-kicker">Latest stable Java release</span>
+        <div><h2 id="latest-version">Loading…</h2><p class="latest-date" id="latest-date">Reading the local archive</p><p class="latest-date" id="latest-title"></p></div>
+        <button class="latest-link" id="latest-link" type="button">Read latest update</button>
+      </section>
+      <div class="archive-layout">
+        <aside class="panel catalog-panel" aria-labelledby="catalog-heading">
+          <h2 class="panel-title" id="catalog-heading">Java version history</h2>
+          <p class="panel-help">Search releases, snapshots, pre-releases, and older builds.</p>
+          <label class="search-label" for="version-search">Search the Java catalogue</label>
+          <input class="search-input" id="version-search" type="search" autocomplete="off" placeholder="Version, update, snapshot…">
+          <div class="filters" id="filters" role="group" aria-label="Filter Java build type"></div>
+          <label class="search-label" for="version-trigger">Selected version</label>
+          <div class="selector-row"><button class="selector-trigger" id="version-trigger" type="button" aria-expanded="false" aria-controls="version-list"><span id="selected-version">Choose a Java version</span></button><button class="selector-arrow" id="selector-open" type="button" aria-label="Open version list">⌄</button></div>
+          <div class="version-list" id="version-list" role="group" aria-label="Java versions" hidden></div>
+          <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Loading the curated local Java catalogue…</p>
+        </aside>
+        <article class="panel detail-panel" aria-labelledby="detail-version">
+          <header class="version-heading"><div><p class="eyebrow">Java Edition update notes</p><h2 id="detail-version">Loading…</h2><p class="version-title" id="detail-title"></p><div class="version-meta"><span class="meta-pill" id="detail-date"></span><span class="meta-pill accent" id="detail-type"></span></div></div></header>
+          <p class="summary" id="detail-summary">Loading the local Java summary.</p>
+          <h3 class="notes-heading">Patch notes and changes</h3>
+          <div id="detail-notes" aria-live="polite"></div>
+          <section class="source-block" aria-label="Java version sources"><h3>Verification and further reading</h3><p>CoreGG summaries are written in original wording. Official references are provided for verification and the full source changelog.</p><p id="detail-source"></p></section>
+          <nav class="version-pager" aria-label="Browse Java versions"><button class="action-button" id="previous-version" type="button">← Older version</button><button class="action-button" id="next-version" type="button">Newer version →</button></nav>
+        </article>
+      </div>
+    </main>
+    <footer class="archive-footer"><p>CoreGG · Minecraft Java Edition version archive. Minecraft and Java Edition are trademarks of Mojang Studios and Microsoft; this independent fan resource is not affiliated with them.</p><p>Archive data locally verified November 27, 2026. Online catalogues may update when official release feeds are reachable.</p><p><a href="../../index.html">CoreGG home</a> · <a href="../bedrock-archive/">Bedrock archive</a> · <a href="../../privacy.html">Privacy</a></p></footer>
+  </div>
+  <script src="../archive.js" defer></script>
+</body>
+</html>

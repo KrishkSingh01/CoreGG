@@ -13,6 +13,11 @@
   const materialsPanel = document.getElementById("materialsExperience");
   const archiveIntro = document.getElementById("archiveIntro");
 
+  function characterHashSlug(character) {
+    return String(character.id || character.name || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
       const open = toggle.getAttribute("aria-expanded") !== "true";
@@ -49,11 +54,23 @@
   }
 
   function characterFromHash() {
-    if (!location.hash.startsWith("#character=")) return null;
+    const value = String(location.hash || "").replace(/^#/, "");
+    if (!value || value.toLowerCase() === "materials" || value.toLowerCase() === "builds") return null;
+    const legacyMatch = value.match(/^character=(.*)$/i);
+    let requestedName;
     try {
-      const requestedName = decodeURIComponent(location.hash.slice(11)).trim().toLowerCase();
+      requestedName = decodeURIComponent(legacyMatch ? legacyMatch[1] : value).trim().toLowerCase();
+    } catch (error) {
+      return null;
+    }
+    if (!requestedName) return null;
+    try {
       return characters.find(function (character) {
-        return character.name.trim().toLowerCase() === requestedName;
+        const name = character.name.trim().toLowerCase();
+        return characterHashSlug(character) === requestedName
+          || characterHashSlug({ name: character.name }) === requestedName
+          || name === requestedName
+          || name.replace(/\s+/g, "-") === requestedName;
       }) || null;
     } catch (error) {
       return null;
@@ -62,7 +79,8 @@
 
   function routeFromHash() {
     if (location.hash === "#materials") {
-      if (typeof closeModal === "function") closeModal();
+      const overlay = document.getElementById("modal-overlay");
+      if (overlay && overlay.classList.contains("active") && typeof closeModal === "function") closeModal(true);
       goToMaterials(true);
       return;
     }
@@ -70,7 +88,11 @@
     const character = characterFromHash();
     if (character) {
       goToMaterials(false);
-      if (typeof openModal === "function") openModal(character);
+      const overlay = document.getElementById("modal-overlay");
+      const slug = characterHashSlug(character);
+      if (typeof openModal === "function" && (!overlay || !overlay.classList.contains("active") || overlay.dataset.characterSlug !== slug)) {
+        openModal(character, true);
+      }
       return;
     }
 

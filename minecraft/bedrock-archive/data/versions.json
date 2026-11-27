@@ -1,0 +1,746 @@
+{
+  "edition": "Bedrock",
+  "verifiedOn": "2026-11-27",
+  "latestStable": "26.63",
+  "sources": {
+    "releases": "https://feedback.minecraft.net/api/v2/help_center/sections/360001186971/articles.json?locale=en-us&per_page=100",
+    "previews": "https://feedback.minecraft.net/api/v2/help_center/sections/360001185332/articles.json?locale=en-us&per_page=100",
+    "history": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs"
+  },
+  "versions": [
+    {
+      "version": "26.63",
+      "date": "2026-11-11",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "The latest stable Bedrock hotfix fixes first-connection multiplayer issues and a Windows startup hang.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "Fixed an issue on first connection to experiences that could prevent some multiplayer features from working."
+        ],
+        "technical": [
+          "Includes Editor and Pro Realms Editor fixes."
+        ],
+        "fixes": [
+          "Fixed a Windows startup issue that could leave the game stuck at 73%."
+        ],
+        "experimental": [],
+        "platform": [
+          "The official notes say rollout timing can vary by platform."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50306516691853-Minecraft-Bedrock-Edition-26-63-Hotfix-Changelog",
+      "sourceLabel": "Official Bedrock 26.63 hotfix notes"
+    },
+    {
+      "version": "26.70.26",
+      "date": "2026-11-17",
+      "type": "preview",
+      "title": "Bedrock Beta & Preview",
+      "summary": "A testing build with experimental Off-hand Parity. Preview and Beta content may change before release.",
+      "details": {
+        "features": [
+          "The experimental Off-hand Parity option lets players hold and place blocks, use items, and swap items between hands."
+        ],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "Adds a Shield button to touch controls when the experiment is enabled."
+        ],
+        "technical": [],
+        "fixes": [
+          "Additional block, mob, and sound fixes are listed in the official testing notes."
+        ],
+        "experimental": [
+          "Off-hand Parity."
+        ],
+        "platform": [
+          "Minecraft Preview is available on Xbox, PlayStation, Windows, and iOS. The Beta is available on Android."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50449951148429-Minecraft-Beta-Preview-26-70-26",
+      "sourceLabel": "Official Bedrock Preview 26.70.26 notes"
+    },
+    {
+      "version": "26.62",
+      "date": "2026-11-05",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "A cross-platform hotfix covering graphical interaction, stability, and Realms behavior.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "Fixed block selection preventing interaction with entities inside blocks."
+        ],
+        "technical": [],
+        "fixes": [
+          "Improved Xbox stability under significant memory pressure.",
+          "Fixed a Nintendo Switch 2 crash when rendering scenes with many objects.",
+          "Fixed cached cloud-sync settings affecting Realms purchases."
+        ],
+        "experimental": [],
+        "platform": [
+          "The notes include Xbox and Nintendo Switch 2-specific fixes."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50159598275725-Minecraft-Bedrock-Edition-26-62-Hotfix-Changelog",
+      "sourceLabel": "Official Bedrock 26.62 hotfix notes"
+    },
+    {
+      "version": "26.60",
+      "date": "2026-10-27",
+      "type": "release",
+      "title": "Bedrock Edition 26.60",
+      "summary": "A stable Bedrock update with experimental upcoming-drop features and a large group of fixes.",
+      "details": {
+        "features": [
+          "The official changelog introduces experimental features for the upcoming game drop."
+        ],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "The official article reports more than 600 bug fixes."
+        ],
+        "technical": [
+          "Includes technical updates to Bedrock behavior and data systems."
+        ],
+        "fixes": [
+          "The source changelog contains the complete fix list."
+        ],
+        "experimental": [
+          "Upcoming-drop features are experimental."
+        ],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/49852828563853-Minecraft-Bedrock-Edition-26-60-Changelog",
+      "sourceLabel": "Official Bedrock 26.60 notes"
+    },
+    {
+      "version": "26.52",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.52 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.51",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.51 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.50",
+      "date": "2026-09-15",
+      "type": "release",
+      "title": "Wilderness Bound",
+      "summary": "The Bedrock release for the Wilderness Bound game drop adds a new forest, camps, and building options.",
+      "details": {
+        "features": [
+          "Dappled Forest biome, Poplar trees, Abandoned Camps, Shelf Mushrooms, and Red Shrubs.",
+          "Straw Beds, Cushions, expanded Wool and Concrete blocks, and new Explorer Maps."
+        ],
+        "blocksItems": [
+          "Straw Beds, Cushions, expanded Wool and Concrete blocks."
+        ],
+        "mobs": [],
+        "gameplay": [
+          "Explorer Maps and new camp locations expand exploration."
+        ],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/48826825649933-Minecraft-Bedrock-Edition-26-50-Changelog-Wilderness-Bound",
+      "sourceLabel": "Official Bedrock 26.50 notes"
+    },
+    {
+      "version": "26.44/45",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfixes",
+      "summary": "Combined official catalogue entry covering the 26.44 and 26.45 hotfixes. Dates and individual fixes are not in the offline seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.41/42/43",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfixes",
+      "summary": "Combined official catalogue entry covering 26.41, 26.42, and 26.43. Detailed offline notes are not included.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.40",
+      "type": "release",
+      "title": "Bedrock Edition 26.40",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.34/35",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfixes",
+      "summary": "Combined official catalogue entry covering 26.34 and 26.35. Detailed offline notes are not included.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.33",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.33 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.32",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.32 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.31",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.31 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.30",
+      "type": "release",
+      "title": "Chaos Cubed",
+      "summary": "Bedrock release for the Chaos Cubed game drop, featuring the Sulfur Cube and Sulfur Caves.",
+      "details": {
+        "features": [
+          "Sulfur Cube, Sulfur Caves, and Sulfur and Cinnabar building sets."
+        ],
+        "blocksItems": [
+          "Sulfur and Cinnabar building sets."
+        ],
+        "mobs": [
+          "Sulfur Cube."
+        ],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.23",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.23 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.21",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.21 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.20",
+      "type": "release",
+      "title": "Bedrock Edition 26.20",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.13",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.13 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.12",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.12 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.11",
+      "type": "hotfix",
+      "title": "Bedrock Edition hotfix",
+      "summary": "Official 26.11 hotfix catalogue entry. A detailed offline summary is not included in this seed.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.10",
+      "type": "release",
+      "title": "Tiny Takeover",
+      "summary": "Bedrock release for the Tiny Takeover game drop, featuring baby-mob variants and new sounds.",
+      "details": {
+        "features": [
+          "Baby-mob variants and sounds from the Tiny Takeover game drop."
+        ],
+        "blocksItems": [],
+        "mobs": [
+          "Baby-mob variants."
+        ],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.3",
+      "type": "release",
+      "title": "Bedrock Edition 26.3",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.2",
+      "type": "release",
+      "title": "Bedrock Edition 26.2",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.1",
+      "type": "release",
+      "title": "Bedrock Edition 26.1",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "26.0",
+      "type": "release",
+      "title": "Bedrock Edition 26.0",
+      "summary": "Official stable Bedrock release entry; this offline seed does not include a detailed local summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "platform": []
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Bedrock release changelog archive"
+    },
+    {
+      "version": "1.21",
+      "type": "release",
+      "title": "Tricky Trials",
+      "summary": "Trial Chambers add replayable combat rooms, new vault rewards, and a broad set of copper building blocks. The update also adds the mace, wind charges, and two hostile trial mobs.",
+      "details": {
+        "features": [
+          "Trial Chambers are underground structures built around exploration, traps, and combat challenges.",
+          "Ominous Trials offer a harder optional challenge with stronger encounters and different rewards."
+        ],
+        "blocksItems": [
+          "The mace, wind charge, trial keys, vaults, trial spawners, and expanded copper and tuff families."
+        ],
+        "mobs": [
+          "Breeze and Bogged join the Trial Chamber encounters."
+        ],
+        "gameplay": [
+          "Bad Omen now leads into Raid Omen or Trial Omen events instead of starting a raid immediately.",
+          "New mace enchantments and status effects add combat options."
+        ],
+        "worldGeneration": [
+          "Trial Chambers generate underground in the Overworld."
+        ],
+        "technical": [
+          "The release includes chunk-loading performance improvements."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/27451789924237-Minecraft-Bedrock-Edition-1-21-Tricky-Trials",
+      "sourceLabel": "Official Bedrock 1.21 notes",
+      "date": "2024-06-13"
+    },
+    {
+      "version": "1.20",
+      "type": "release",
+      "title": "Trails & Tales",
+      "summary": "Trails & Tales adds archaeology, a new cherry biome, the Sniffer and Camel, and new ways to personalize equipment and tell stories through signs and books.",
+      "details": {
+        "features": [
+          "Archaeology adds suspicious blocks, brushes, and buried pottery finds.",
+          "Cherry Groves and the Sniffer add new exploration and collecting goals."
+        ],
+        "blocksItems": [
+          "Cherry and bamboo building sets, armor trims, pottery sherds, hanging signs, and chiseled bookshelves."
+        ],
+        "mobs": [
+          "The Sniffer and Camel are new mobs."
+        ],
+        "gameplay": [
+          "Smithing templates change how Netherite equipment is made, and armor trims let players customize armor appearance.",
+          "Books can be stored in chiseled bookshelves."
+        ],
+        "platform": [
+          "The Bedrock update also made Minecraft available on Chromebook."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/16421714461453-Minecraft-Trails-Tales-1-20-0-Bedrock",
+      "sourceLabel": "Official Bedrock 1.20 notes",
+      "date": "2023-06-07"
+    },
+    {
+      "version": "1.19",
+      "type": "release",
+      "title": "The Wild Update",
+      "summary": "The Wild Update expands the Overworld with mangrove swamps and the Deep Dark, and introduces the Warden, Allay, frogs, and sculk-based blocks.",
+      "details": {
+        "features": [
+          "The Deep Dark and Ancient Cities add a stealth-focused underground area.",
+          "Mangrove Swamps add a new wetland biome and wood set."
+        ],
+        "blocksItems": [
+          "Sculk blocks, mud, mangrove roots and wood, and boats with chests."
+        ],
+        "mobs": [
+          "Warden, Allay, frogs, and tadpoles."
+        ],
+        "gameplay": [
+          "Players can move items by boat while carrying a chest."
+        ],
+        "worldGeneration": [
+          "Mangrove Swamps, the Deep Dark, and Ancient Cities."
+        ]
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/the-wild-update-here",
+      "sourceLabel": "Official Wild Update notes",
+      "date": "2022-06-07"
+    },
+    {
+      "version": "1.18",
+      "type": "release",
+      "title": "Caves & Cliffs: Part II",
+      "summary": "Part II overhauls Overworld terrain generation, extends the buildable world vertically, and adds larger cave systems and new cave and mountain biomes.",
+      "details": {
+        "features": [
+          "The Overworld gains more vertical room for building and exploration.",
+          "Terrain generation now produces taller mountain ranges and larger cave networks."
+        ],
+        "worldGeneration": [
+          "Lush Caves, Dripstone Caves, and new mountain terrain shape the updated Overworld.",
+          "Biome blending and cave and ore generation were revised for the new terrain."
+        ],
+        "notes": [
+          "This Java release is the second part of Caves & Cliffs; several mobs and blocks arrived in Java 1.17."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/4414284658701-Minecraft-Caves-Cliffs-Part-II-1-18-0-Bedrock",
+      "sourceLabel": "Official Bedrock 1.18 notes",
+      "date": "2021-11-30"
+    },
+    {
+      "version": "1.16",
+      "type": "release",
+      "title": "Nether Update",
+      "summary": "The Nether gains distinct biomes, new mobs, and ancient debris for crafting Netherite equipment.",
+      "details": {
+        "features": [
+          "Crimson Forest, Warped Forest, Soul Sand Valley, and Basalt Deltas add new Nether environments."
+        ],
+        "blocksItems": [
+          "Ancient debris and Netherite equipment, plus new wood, basalt, and blackstone materials."
+        ],
+        "mobs": [
+          "Piglins, Hoglins, and Striders."
+        ],
+        "gameplay": [
+          "Gold armor helps players avoid hostility from most Piglins; Hoglins can be bred and hunted."
+        ],
+        "worldGeneration": [
+          "The Nether is divided into multiple biomes with distinct terrain and hazards."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.4",
+      "type": "release",
+      "title": "Update Aquatic",
+      "summary": "Update Aquatic brings renewed focus to oceans with underwater terrain, creatures, and exploration rewards.",
+      "details": {
+        "features": [
+          "Coral reefs, shipwrecks, and underwater ruins give ocean trips new discoveries."
+        ],
+        "blocksItems": [
+          "Tridents, conduits, coral, kelp, sea grass, and prismarine features."
+        ],
+        "mobs": [
+          "Dolphins, turtles, cod, salmon, pufferfish, and drowned."
+        ],
+        "gameplay": [
+          "Water movement and swimming change how players travel below the surface."
+        ],
+        "worldGeneration": [
+          "Ocean biomes gain varied terrain and underwater structures."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.2",
+      "type": "release",
+      "title": "Better Together Update",
+      "summary": "The Better Together Update brings cross-platform play to supported Bedrock devices and expands creative building tools.",
+      "details": {
+        "features": [
+          "Supported devices can play together through cross-platform multiplayer."
+        ],
+        "blocksItems": [
+          "Parrots, stained glass, banners, armor stands, concrete, glazed terracotta, and fireworks."
+        ],
+        "mobs": [
+          "Parrots can perch on players and imitate nearby hostile creatures."
+        ],
+        "gameplay": [
+          "The update adds a book-and-quill, jukebox changes, and new world options."
+        ],
+        "platform": [
+          "Cross-platform multiplayer is available on supported Bedrock devices."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.0",
+      "type": "release",
+      "title": "Ender Update",
+      "summary": "The Ender Update brings the End dimension and dragon encounter to the Bedrock version history.",
+      "details": {
+        "features": [
+          "The End dimension and End Cities create a new destination for exploration."
+        ],
+        "blocksItems": [
+          "Elytra, shulker boxes, chorus plants, and End-related materials."
+        ],
+        "mobs": [
+          "The Ender Dragon and Shulkers."
+        ],
+        "gameplay": [
+          "Players can glide with Elytra and store items in shulker boxes."
+        ],
+        "worldGeneration": [
+          "End Cities generate across the outer End islands."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    }
+  ]
+}

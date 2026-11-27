@@ -1,0 +1,441 @@
+{
+  "edition": "Java",
+  "verifiedOn": "2026-11-27",
+  "latestStable": "26.3",
+  "sources": {
+    "manifest": "https://launchermeta.mojang.com/mc/game/version_manifest_v2.json",
+    "releases": "https://feedback.minecraft.net/api/v2/help_center/sections/360001186971/articles.json?locale=en-us&per_page=100",
+    "snapshots": "https://feedback.minecraft.net/api/v2/help_center/sections/360002267532/articles.json?locale=en-us&per_page=100",
+    "history": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs"
+  },
+  "versions": [
+    {
+      "version": "26.3",
+      "date": "2026-09-15",
+      "type": "release",
+      "title": "Wilderness Bound",
+      "summary": "The latest stable Java release adds the Dappled Forest and new ways to explore, build, and camp.",
+      "details": {
+        "features": [
+          "Dappled Forest biome, Poplar trees, Shelf Mushrooms, Red Shrubs, and Abandoned Camps.",
+          "Explorer Maps, Cushions, Straw Beds, and new Wool and Concrete stairs and slabs.",
+          "Spectator portal travel and Realms invite-code improvements."
+        ],
+        "blocksItems": [
+          "Poplar wood set, Shelf Mushrooms, Red Shrubs, Cushions, Straw Beds, and new Wool and Concrete slabs and stairs."
+        ],
+        "mobs": [],
+        "gameplay": [
+          "Explorer Maps have dedicated items and icons; map directions and Villager trade updates changed."
+        ],
+        "worldGeneration": [
+          "Added the Dappled Forest and Abandoned Camps."
+        ],
+        "technical": [
+          "Updated map visuals, transparency, structure-location performance, and chunk-generation performance."
+        ],
+        "fixes": [],
+        "experimental": [],
+        "notes": [
+          "Official release notes contain the complete change and bug-fix list."
+        ]
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3",
+      "sourceLabel": "Official Java 26.3 notes"
+    },
+    {
+      "version": "26.4 Pre-release 1",
+      "date": "2026-11-24",
+      "type": "pre-release",
+      "title": "Deep Freeze",
+      "summary": "An in-development build with Realms, friend-request, and gameplay reliability updates. It is not a stable release.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "Improved Realms world upload and download speed and reliability.",
+          "Improved friend-request reliability and speed.",
+          "Adjusted item-use cooldowns and several ice-block break sounds."
+        ],
+        "worldGeneration": [],
+        "technical": [
+          "Data Pack version 128.1.",
+          "Server-console commands are rejected while the server is starting."
+        ],
+        "fixes": [],
+        "experimental": [],
+        "notes": [
+          "Pre-releases are testing versions and may change before the stable release."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50642841188365-Minecraft-Java-Edition-26-4-Pre-release-1",
+      "sourceLabel": "Official Java 26.4 Pre-release 1 notes"
+    },
+    {
+      "version": "26.4 Snapshot 9",
+      "date": "2026-11-17",
+      "type": "snapshot",
+      "title": "Deep Freeze",
+      "summary": "An in-development snapshot with Vulkan graphics and fog-setting changes.",
+      "details": {
+        "features": [
+          "Added a Repeat Recipe/Trade keybind.",
+          "Made Vulkan the default graphics backend.",
+          "Added a separate Improved Fog video setting."
+        ],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [
+          "Improved keyboard navigation and narration."
+        ],
+        "worldGeneration": [],
+        "technical": [
+          "Snapshot 9 includes changes to the graphics backend and video settings."
+        ],
+        "fixes": [],
+        "experimental": [],
+        "notes": [
+          "Snapshots are testing versions; back up worlds before using them."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50451805456525-Minecraft-Java-Edition-26-4-Snapshot-9",
+      "sourceLabel": "Official Java 26.4 Snapshot 9 notes"
+    },
+    {
+      "version": "26.2",
+      "date": "2026-06-16",
+      "type": "release",
+      "title": "Chaos Cubed",
+      "summary": "A game drop centered on sulfur caves, the Sulfur Cube, and new building materials.",
+      "details": {
+        "features": [
+          "Sulfur Cube mob and Sulfur Caves biome.",
+          "Cinnabar and Sulfur block sets, Sulfur Spikes, and the Potent Sulfur block.",
+          "Friends List and new music."
+        ],
+        "blocksItems": [
+          "Cinnabar and Sulfur block sets, Sulfur Spikes, and Potent Sulfur."
+        ],
+        "mobs": [
+          "Sulfur Cube."
+        ],
+        "gameplay": [],
+        "worldGeneration": [
+          "Sulfur Caves."
+        ],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "notes": []
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-2",
+      "sourceLabel": "Official Java 26.2 notes"
+    },
+    {
+      "version": "26.1.1",
+      "type": "hotfix",
+      "title": "Java Edition hotfix",
+      "summary": "An official Java hotfix record. The locally stored seed does not include a verified fix summary.",
+      "details": {
+        "features": [],
+        "blocksItems": [],
+        "mobs": [],
+        "gameplay": [],
+        "worldGeneration": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "notes": [
+          "Check the linked official release list for the release-specific changelog."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official release changelog archive"
+    },
+    {
+      "version": "26.1",
+      "date": "2026-03-24",
+      "type": "release",
+      "title": "Tiny Takeover",
+      "summary": "A game drop adding baby-mob variants, animal sounds, and the Golden Dandelion.",
+      "details": {
+        "features": [
+          "New baby sounds for Wolves, Cats, Pigs, Horses, and Chickens.",
+          "Golden Dandelion and new adult animal sound variants."
+        ],
+        "blocksItems": [
+          "Golden Dandelion."
+        ],
+        "mobs": [
+          "Updated baby-mob variants and animal sounds."
+        ],
+        "gameplay": [],
+        "worldGeneration": [],
+        "technical": [],
+        "fixes": [],
+        "experimental": [],
+        "notes": []
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-1",
+      "sourceLabel": "Official Java 26.1 notes"
+    },
+    {
+      "version": "1.21",
+      "type": "release",
+      "title": "Tricky Trials",
+      "summary": "Trial Chambers add replayable combat rooms, new vault rewards, and a broad set of copper building blocks. The update also adds the mace, wind charges, and two hostile trial mobs.",
+      "details": {
+        "features": [
+          "Trial Chambers are underground structures built around exploration, traps, and combat challenges.",
+          "Ominous Trials offer a harder optional challenge with stronger encounters and different rewards."
+        ],
+        "blocksItems": [
+          "The mace, wind charge, trial keys, vaults, trial spawners, and expanded copper and tuff families."
+        ],
+        "mobs": [
+          "Breeze and Bogged join the Trial Chamber encounters."
+        ],
+        "gameplay": [
+          "Bad Omen now leads into Raid Omen or Trial Omen events instead of starting a raid immediately.",
+          "New mace enchantments and status effects add combat options."
+        ],
+        "worldGeneration": [
+          "Trial Chambers generate underground in the Overworld."
+        ],
+        "technical": [
+          "The release includes chunk-loading performance improvements."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/27547857163917-Minecraft-Java-Edition-1-21-Tricky-Trials",
+      "sourceLabel": "Official Java 1.21 notes",
+      "date": "2024-06-13"
+    },
+    {
+      "version": "1.20",
+      "type": "release",
+      "title": "Trails & Tales",
+      "summary": "Trails & Tales adds archaeology, a new cherry biome, the Sniffer and Camel, and new ways to personalize equipment and tell stories through signs and books.",
+      "details": {
+        "features": [
+          "Archaeology adds suspicious blocks, brushes, and buried pottery finds.",
+          "Cherry Groves and the Sniffer add new exploration and collecting goals."
+        ],
+        "blocksItems": [
+          "Cherry and bamboo building sets, armor trims, pottery sherds, hanging signs, and chiseled bookshelves."
+        ],
+        "mobs": [
+          "The Sniffer and Camel are new mobs."
+        ],
+        "gameplay": [
+          "Smithing templates change how Netherite equipment is made, and armor trims let players customize armor appearance.",
+          "Books can be stored in chiseled bookshelves."
+        ]
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/trails-tales-update-out-today-java",
+      "sourceLabel": "Official Java Trails & Tales notes",
+      "date": "2023-06-07"
+    },
+    {
+      "version": "1.19",
+      "type": "release",
+      "title": "The Wild Update",
+      "summary": "The Wild Update expands the Overworld with mangrove swamps and the Deep Dark, and introduces the Warden, Allay, frogs, and sculk-based blocks.",
+      "details": {
+        "features": [
+          "The Deep Dark and Ancient Cities add a stealth-focused underground area.",
+          "Mangrove Swamps add a new wetland biome and wood set."
+        ],
+        "blocksItems": [
+          "Sculk blocks, mud, mangrove roots and wood, and boats with chests."
+        ],
+        "mobs": [
+          "Warden, Allay, frogs, and tadpoles."
+        ],
+        "gameplay": [
+          "Players can move items by boat while carrying a chest."
+        ],
+        "worldGeneration": [
+          "Mangrove Swamps, the Deep Dark, and Ancient Cities."
+        ]
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/the-wild-update-here",
+      "sourceLabel": "Official Wild Update notes",
+      "date": "2022-06-07"
+    },
+    {
+      "version": "1.18",
+      "type": "release",
+      "title": "Caves & Cliffs: Part II",
+      "summary": "Part II overhauls Overworld terrain generation, extends the buildable world vertically, and adds larger cave systems and new cave and mountain biomes.",
+      "details": {
+        "features": [
+          "The Overworld gains more vertical room for building and exploration.",
+          "Terrain generation now produces taller mountain ranges and larger cave networks."
+        ],
+        "worldGeneration": [
+          "Lush Caves, Dripstone Caves, and new mountain terrain shape the updated Overworld.",
+          "Biome blending and cave and ore generation were revised for the new terrain."
+        ],
+        "notes": [
+          "This Java release is the second part of Caves & Cliffs; several mobs and blocks arrived in Java 1.17."
+        ]
+      },
+      "sourceUrl": "https://www.minecraft.net/en-us/article/the-caves---cliffs-part-ii-update-here",
+      "sourceLabel": "Official Caves & Cliffs: Part II notes",
+      "date": "2021-11-30"
+    },
+    {
+      "version": "1.17",
+      "type": "release",
+      "title": "Caves & Cliffs: Part I",
+      "summary": "Part I introduces copper, amethyst geodes, and several new cave and mountain creatures.",
+      "details": {
+        "features": [
+          "Amethyst geodes add a new underground discovery and crafting resource.",
+          "Goats, axolotls, and glow squids expand the creature roster."
+        ],
+        "blocksItems": [
+          "Copper, lightning rods, spyglasses, tinted glass, and amethyst blocks and shards."
+        ],
+        "mobs": [
+          "Axolotls, goats, and glow squids."
+        ],
+        "gameplay": [
+          "Copper changes appearance over time and can be protected with wax."
+        ],
+        "notes": [
+          "This was the first part of Caves & Cliffs; major cave and terrain generation changes arrived later."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.16",
+      "type": "release",
+      "title": "Nether Update",
+      "summary": "The Nether gains distinct biomes, new mobs, and ancient debris for crafting Netherite equipment.",
+      "details": {
+        "features": [
+          "Crimson Forest, Warped Forest, Soul Sand Valley, and Basalt Deltas add new Nether environments."
+        ],
+        "blocksItems": [
+          "Ancient debris and Netherite equipment, plus new wood, basalt, and blackstone materials."
+        ],
+        "mobs": [
+          "Piglins, Hoglins, and Striders."
+        ],
+        "gameplay": [
+          "Gold armor helps players avoid hostility from most Piglins; Hoglins can be bred and hunted."
+        ],
+        "worldGeneration": [
+          "The Nether is divided into multiple biomes with distinct terrain and hazards."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.13",
+      "type": "release",
+      "title": "Update Aquatic",
+      "summary": "The Update Aquatic rebuilds ocean exploration with new underwater terrain, creatures, and tools.",
+      "details": {
+        "features": [
+          "Shipwrecks, ocean ruins, coral reefs, and underwater ravines enrich ocean exploration."
+        ],
+        "blocksItems": [
+          "Tridents, conduits, kelp, coral blocks, sea grass, and the stripped log variants."
+        ],
+        "mobs": [
+          "Dolphins, turtles, cod, salmon, pufferfish, and drowned."
+        ],
+        "gameplay": [
+          "Swimming and water movement were revised, and players can explore underwater for longer with new equipment."
+        ],
+        "worldGeneration": [
+          "Warm, lukewarm, cold, and frozen ocean variants receive more distinctive terrain and life."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.9",
+      "type": "release",
+      "title": "Combat Update",
+      "summary": "The Combat Update expands the End and introduces new combat equipment and movement choices.",
+      "details": {
+        "features": [
+          "End Cities and End Ships give the outer End islands new exploration rewards."
+        ],
+        "blocksItems": [
+          "Elytra, shields, chorus plants and fruit, and tipped arrows."
+        ],
+        "mobs": [
+          "Shulkers defend End Cities."
+        ],
+        "gameplay": [
+          "A cooldown-based attack system and off-hand equipment change how combat is timed."
+        ],
+        "worldGeneration": [
+          "The outer End islands generate End Cities and End Ships."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.8",
+      "type": "release",
+      "title": "Bountiful Update",
+      "summary": "The Bountiful Update adds underwater monuments, new building options, and tools for map makers.",
+      "details": {
+        "features": [
+          "Ocean Monuments introduce a large underwater structure with a new exploration challenge."
+        ],
+        "blocksItems": [
+          "Slime blocks, banners, armor stands, prismarine, sea lanterns, and andesite, diorite, and granite."
+        ],
+        "mobs": [
+          "Guardians and Elder Guardians protect Ocean Monuments."
+        ],
+        "gameplay": [
+          "Spectators can observe worlds without interacting, and map makers gain new commands and tools."
+        ],
+        "worldGeneration": [
+          "Ocean Monuments generate underwater."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    },
+    {
+      "version": "1.0",
+      "date": "2011-11-18",
+      "type": "release",
+      "title": "Adventure Update",
+      "summary": "Minecraft 1.0 completes the original release with the End, the Ender Dragon, brewing, and enchanting.",
+      "details": {
+        "features": [
+          "The End dimension and its central dragon encounter provide a new survival goal."
+        ],
+        "blocksItems": [
+          "Brewing stands, potions, enchantment tables, and End-related materials."
+        ],
+        "mobs": [
+          "The Ender Dragon is the major boss encounter."
+        ],
+        "gameplay": [
+          "Brewing and enchanting add new ways to prepare equipment and potions."
+        ],
+        "worldGeneration": [
+          "The End dimension is now accessible through strongholds."
+        ]
+      },
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/sections/360001186971-Release-Changelogs",
+      "sourceLabel": "Official Minecraft release changelog archive"
+    }
+  ]
+}

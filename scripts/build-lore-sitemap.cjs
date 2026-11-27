@@ -13,6 +13,8 @@ const fileDate = (relative) => {
 };
 const staticPages = [
   { file: "index.html", route: "/", priority: 1.0 },
+  { file: "minecraft/java-archive/index.html", route: "/minecraft/java-archive", priority: 0.75 },
+  { file: "minecraft/bedrock-archive/index.html", route: "/minecraft/bedrock-archive", priority: 0.75 },
   { file: "coregenshin.html", route: "/coregenshin", priority: 0.8 },
   { file: "coregenshin-builds.html", route: "/coregenshin-builds", priority: 0.8 },
   { file: "coreminecraft.html", route: "/coreminecraft", priority: 0.6 },

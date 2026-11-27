@@ -795,6 +795,8 @@
             max-height: 140px;
         }
 
+        #level-menu.picker-panel.is-open { max-height: 220px; }
+
         .picker-heading {
             color: #baffba;
             font-size: 10px;
@@ -810,6 +812,9 @@
             width: 100%;
             gap: 8px;
         }
+
+        #level-menu .picker-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+        #level-menu .edition-option { padding-inline: 5px; font-size: clamp(9px, 2.5vw, 11px); letter-spacing: .06em; line-height: 1.2; }
 
         .edition-option {
             flex: 1;
@@ -1324,6 +1329,7 @@
                     <div class="picker-heading" id="level-heading">Choose your path</div>
                     <div class="picker-options">
                         <button class="edition-option" id="beginner-option" type="button">Beginner</button>
+                        <button class="edition-option" id="version-archive-option" type="button">Version Archive</button>
                         <button class="edition-option" id="professional-option" data-java-href="./coreminecraftpro.html" data-bedrock-href="./minecraft-bedrock-professional.html" type="button">Professional</button>
                     </div>
                 </section>
@@ -1460,6 +1466,7 @@
             const javaOption = document.getElementById('java-option');
             const bedrockOption = document.getElementById('bedrock-option');
             const beginnerOption = document.getElementById('beginner-option');
+            const versionArchiveOption = document.getElementById('version-archive-option');
             const professionalOption = document.getElementById('professional-option');
             const defaultText = 'System Standby';
             let selectedEdition = '';
@@ -1525,6 +1532,7 @@
                 editionMenu.classList.remove('is-open');
                 editionMenu.setAttribute('aria-hidden', 'true');
                 levelHeading.textContent = edition + ' Edition · Choose your path';
+                versionArchiveOption.textContent = edition.toUpperCase() + ' VERSION ARCHIVE';
                 levelMenu.classList.add('is-open');
                 levelMenu.setAttribute('aria-hidden', 'false');
             }
@@ -1534,6 +1542,14 @@
                 if (launchTimer) clearTimeout(launchTimer);
                 infoBox.textContent = 'Opening Minecraft ' + selectedEdition + ' · ' + level;
                 infoBox.className = 'dynamic-box active-minecraft';
+
+                if (level === 'Archive') {
+                    const archivePath = selectedEdition === 'Java'
+                        ? './minecraft/java-archive/'
+                        : './minecraft/bedrock-archive/';
+                    launchTimer = setTimeout(() => { window.location.href = archivePath; }, 300);
+                    return;
+                }
 
                 // Open guide pages using relative URLs so they work on GitHub Pages.
                 if (selectedEdition === 'Java' && level === 'Beginner') {
@@ -1603,6 +1619,7 @@
             javaOption.addEventListener('click', (event) => { event.stopPropagation(); chooseEdition('Java'); });
             bedrockOption.addEventListener('click', (event) => { event.stopPropagation(); chooseEdition('Bedrock'); });
             beginnerOption.addEventListener('click', (event) => { event.stopPropagation(); launchMinecraft('Beginner'); });
+            versionArchiveOption.addEventListener('click', (event) => { event.stopPropagation(); launchMinecraft('Archive'); });
             professionalOption.addEventListener('click', (event) => { event.stopPropagation(); launchMinecraft('Professional'); });
 
             document.addEventListener('click', (event) => {

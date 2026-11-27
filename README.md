@@ -8,6 +8,7 @@ CoreGG is a small, static gaming site. Its Genshin Impact section is called Core
 - **Builds and materials** — searchable character guides, build and team references, and a materials planner.
 - **Lore archive** — 198 reading guides about Teyvat’s characters, books, places, history, and open questions. The archive has two visual interfaces, Teyvat Archive and Core Interface; both use the same records and reading progress.
 - **Minecraft guides** — Java and Bedrock beginner guides, plus advanced playbooks for both editions. The main page also links to the guides and includes coordinate and stack calculators.
+- **Minecraft version archives** — separate Java and Bedrock archive websites at `minecraft/java-archive/` and `minecraft/bedrock-archive/`. Each has its own version database, search, filters, navigation, original locally readable patch summaries, and official source links. The home-page edition picker opens the matching archive.
 - **Privacy policy** — describes browser storage, external resources, and the pages that load the advertising tag.
 
 The Lore archive is its own interface within the site. It has a separate header and design, and its entries can be opened as ordinary HTML pages.
@@ -16,12 +17,12 @@ The Lore archive is its own interface within the site. It has a separate header 
 
 All asset folders sit directly in this project folder.
 
-- `css/` and `js/` hold the shared styles, browser code, and Lore data.
+- `css/` and `js/` hold shared styles, browser code, and Lore data. `minecraft/` holds the independent Java and Bedrock archive pages and data.
 - `coregg-brand/`, `genshin-materials-columbina/`, and `minecraft-images/` hold the brand and game artwork.
 - `lore-catalog-00-7f/` and `lore-catalog-80-ff/` hold the hash-sharded Lore covers; `lore-records/`, `lore-preview/`, and `lore-brand/` hold the other Lore images. Credits are in `lore-attribution.txt`.
 - `columbina-media/` contains the materials planner videos.
 - `lore-entries-01/` through `lore-entries-03/` contain the generated standalone Lore pages.
-- `scripts/` contains the page builder, sitemap builder, static audit, and navigation smoke check.
+- `scripts/` contains the Lore page and sitemap builders, static audit, navigation smoke checks, and Minecraft archive checks.
 - The project root contains the main pages, Cloudflare routing files, robots rules, and sitemap.
 
 ## Technology
@@ -49,6 +50,9 @@ The Lore page script also accepts one entry ID when you only need to rebuild tha
 
 Before publishing, run `node scripts/audit-static-site.cjs` to check page metadata, local references, ad placement, and the sitemap.
 `node scripts/test-coregenshin-navigation.cjs` smoke-tests the builds menu and its materials and character hash routes.
+`node scripts/test-minecraft-edition-archives.cjs` checks the independent edition pages, local data, navigation hooks, archive search/filter logic, and internal asset paths.
+
+The Java archive can expand its catalogue from Mojang's version manifest; both archives try the official Minecraft Feedback changelog catalogues. When a live catalogue is unavailable, each page labels and uses its dated local fallback. The locally verified latest stable versions and testing builds were checked on November 27, 2026.
 
 ## Deployment
 

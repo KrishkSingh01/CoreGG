@@ -1,0 +1,20 @@
+CoreGG character materials artwork and item icon sources
+
+Character artwork (local WEBP copies):
+- Zibai: https://genshindb.com/showcase-art/UI_Gacha_AvatarImg_Zibai.webp
+- Linnea: https://genshindb.com/showcase-art/UI_Gacha_AvatarImg_Linnea.webp
+- Columbina: https://genshindb.com/showcase-art/UI_Gacha_AvatarImg_Columbina.webp
+
+GenshinDB item icon files (local PNG copies):
+- Prithiva Topaz Sliver, Fragment, Chunk, Gemstone: https://genshindb.com/icons/UI_ItemIcon_104171.png through UI_ItemIcon_104174.png
+- Tattered, Immaculate, Frost-Etched Warrants: https://genshindb.com/icons/UI_ItemIcon_112125.png through UI_ItemIcon_112127.png
+- Etherwing Moth: https://genshindb.com/icons/UI_ItemIcon_101272.png
+- Teachings, Guide, Philosophies of Vagrancy: https://genshindb.com/icons/UI_ItemIcon_104362.png through UI_ItemIcon_104364.png
+- Remnant of the Dreadwing: https://genshindb.com/icons/UI_ItemIcon_113084.png
+- Ascended Sample: Queen: https://genshindb.com/icons/UI_ItemIcon_113075.png
+- Elixir of the Heretic: https://genshindb.com/icons/UI_ItemIcon_113083.png
+
+GameWith item icons (local PNG copies):
+- Glaze Lily: https://gamewith.net/genshin-impact/article/show/22435
+- Teachings, Guide, Philosophies of Gold: https://gamewith.net/genshin-impact/article/show/22547 and https://gamewith.net/genshin-impact/article/show/22545
+- Plume of the Fallen Watcher: https://gamewith.net/genshin-impact/article/show/73618

@@ -3500,17 +3500,18 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         window.addEventListener('hashchange', checkHashForModal);
         checkHashForModal();
 
-        // Columbina materials calculator and C1-to-C2 video transition.
+        // Character materials calculator and presentation sequence.
         const materialsNavBtn = document.getElementById('materialsNavBtn');
         const archiveIntro = document.getElementById('archiveIntro');
         const archiveFilters = document.getElementById('archiveFilters');
         const materialsExperience = document.getElementById('materialsExperience');
-        const columbinaBanner = document.getElementById('columbinaBanner');
-        const columbinaBannerImage = document.getElementById('columbinaBannerImage');
-        const columbinaPlanner = document.getElementById('columbinaPlanner');
+        const materialsCharacterGrid = document.getElementById('materialsCharacterGrid');
+        const materialCharacterCards = [...document.querySelectorAll('[data-material-character]')];
+        const materialsPlanner = document.getElementById('materialsPlanner');
         const materialsBackButton = document.getElementById('materialsBackButton');
-        const idleVideo = document.getElementById('columbinaIdleVideo');
-        const revealVideo = document.getElementById('columbinaRevealVideo');
+        const idleVideo = document.getElementById('materialsIdleVideo');
+        const revealVideo = document.getElementById('materialsRevealVideo');
+        const materialsVideoFrame = document.getElementById('materialsVideoFrame');
         const bubbleField = document.getElementById('materialBubbleField');
         const presentationStatus = document.getElementById('materialPresentationStatus');
         const materialResults = document.getElementById('materialResults');
@@ -3522,6 +3523,8 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         const materialsTalentField = document.getElementById('materialsTalentField');
         const materialsTalentSelect = document.getElementById('materialsTalentSelect');
         const materialsContinueButton = document.getElementById('materialsContinueButton');
+        const materialsFarmInfo = document.getElementById('materialsFarmInfo');
+        const materialsResearchLink = document.getElementById('materialsResearchLink');
 
         const columbinaMaterialCatalog = {
             mora: { name: 'Mora', icon: './genshin-materials-columbina/mora.png', short: 'M' },
@@ -3541,21 +3544,22 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             crown: { name: 'Crown of Insight', icon: './genshin-materials-columbina/crown-insight.png', short: 'CI' }
         };
 
-        const columbinaMaterialIconCache = new Map();
-        function warmColumbinaMaterialIcons(mode = currentMaterialMode) {
-            const iconKeys = mode === 'talent'
-                ? ['mora', 'condensate', 'secretions', 'concentrate', 'teachings', 'guide', 'philosophies', 'mask', 'crown']
-                : ['mora', 'winter', 'sliver', 'fragment', 'chunk', 'gemstone', 'condensate', 'secretions', 'concentrate', 'antler'];
-            iconKeys.forEach((key) => {
-                if (columbinaMaterialIconCache.has(key)) return;
+        const materialIconCache = new Map();
+        let activeMaterialProfile;
+        function warmMaterialIcons() {
+            if (!activeMaterialProfile) return;
+            Object.entries(activeMaterialProfile.catalog).forEach(([key, item]) => {
+                if (!item.icon) return;
+                const cacheKey = `${activeMaterialProfile.name}:${key}`;
+                if (materialIconCache.has(cacheKey)) return;
                 const image = new Image();
                 image.decoding = 'async';
                 image.fetchPriority = 'low';
                 image.width = 70;
                 image.height = 70;
-                image.src = columbinaMaterialCatalog[key].icon;
+                image.src = item.icon;
                 if (typeof image.decode === 'function') image.decode().catch(() => {});
-                columbinaMaterialIconCache.set(key, image);
+                materialIconCache.set(cacheKey, image);
             });
         }
         const columbinaAscensionPhases = [
@@ -3579,6 +3583,73 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             { level: 10, costs: { mora: 700000, concentrate: 12, mask: 2, philosophies: 16, crown: 1 } }
         ];
 
+        const sharedMaterialIcon = (name) => './genshin-materials-shared/' + name + '.png';
+        const makeGeoMaterialCatalog = ({ specialtyName, specialtyShort, specialtyIcon, bossName, bossShort, bossIcon, bookName, bookShort, bookSlug, weeklyName, weeklyShort, weeklyIcon }) => ({
+            mora: columbinaMaterialCatalog.mora,
+            specialty: { name: specialtyName, short: specialtyShort, icon: sharedMaterialIcon(specialtyIcon) },
+            sliver: { name: 'Prithiva Topaz Sliver', short: 'PTS', icon: sharedMaterialIcon('prithiva-sliver') },
+            fragment: { name: 'Prithiva Topaz Fragment', short: 'PTF', icon: sharedMaterialIcon('prithiva-fragment') },
+            chunk: { name: 'Prithiva Topaz Chunk', short: 'PTC', icon: sharedMaterialIcon('prithiva-chunk') },
+            gemstone: { name: 'Prithiva Topaz Gemstone', short: 'PTG', icon: sharedMaterialIcon('prithiva-gemstone') },
+            tattered: { name: 'Tattered Warrant', short: 'TW', icon: sharedMaterialIcon('tattered-warrant') },
+            immaculate: { name: 'Immaculate Warrant', short: 'IW', icon: sharedMaterialIcon('immaculate-warrant') },
+            frostEtched: { name: 'Frost-Etched Warrant', short: 'FEW', icon: sharedMaterialIcon('frost-etched-warrant') },
+            boss: { name: bossName, short: bossShort, icon: sharedMaterialIcon(bossIcon) },
+            teachings: { name: `Teachings of ${bookName}`, short: bookShort, icon: sharedMaterialIcon('teachings-' + bookSlug) },
+            guide: { name: `Guide to ${bookName}`, short: `G${bookShort}`, icon: sharedMaterialIcon('guide-' + bookSlug) },
+            philosophies: { name: `Philosophies of ${bookName}`, short: `P${bookShort}`, icon: sharedMaterialIcon('philosophies-' + bookSlug) },
+            weekly: { name: weeklyName, short: weeklyShort, icon: sharedMaterialIcon(weeklyIcon) },
+            crown: columbinaMaterialCatalog.crown
+        });
+        const makeGeoAscensionPhases = () => [
+            { level: 20, costs: { mora: 20000, tattered: 3, sliver: 1, specialty: 3 } },
+            { level: 40, costs: { mora: 40000, tattered: 15, boss: 2, fragment: 3, specialty: 10 } },
+            { level: 50, costs: { mora: 60000, immaculate: 12, boss: 4, fragment: 6, specialty: 20 } },
+            { level: 60, costs: { mora: 80000, immaculate: 18, boss: 8, chunk: 3, specialty: 30 } },
+            { level: 70, costs: { mora: 100000, frostEtched: 12, boss: 12, chunk: 6, specialty: 45 } },
+            { level: 80, costs: { mora: 120000, frostEtched: 24, boss: 20, gemstone: 6, specialty: 60 } }
+        ];
+        const makeGeoTalentLevels = () => [
+            { level: 2, costs: { mora: 12500, tattered: 6, teachings: 3 } },
+            { level: 3, costs: { mora: 17500, immaculate: 3, guide: 2 } },
+            { level: 4, costs: { mora: 25000, immaculate: 4, guide: 4 } },
+            { level: 5, costs: { mora: 30000, immaculate: 6, guide: 6 } },
+            { level: 6, costs: { mora: 37500, immaculate: 9, guide: 9 } },
+            { level: 7, costs: { mora: 120000, frostEtched: 4, weekly: 1, philosophies: 4 } },
+            { level: 8, costs: { mora: 260000, frostEtched: 6, weekly: 1, philosophies: 6 } },
+            { level: 9, costs: { mora: 450000, frostEtched: 9, weekly: 2, philosophies: 12 } },
+            { level: 10, costs: { mora: 700000, frostEtched: 12, weekly: 2, philosophies: 16, crown: 1 } }
+        ];
+        const materialProfiles = {
+            Columbina: {
+                name: 'Columbina', element: 'Hydro', weapon: 'Catalyst', rarity: '5-star',
+                portrait: './genshin-materials-shared/columbina-art.webp',
+                catalog: columbinaMaterialCatalog, ascensionPhases: columbinaAscensionPhases, talentLevels: columbinaTalentLevels,
+                idleVideo: './columbina-media/idle.mp4', revealVideo: './columbina-media/presentation.mp4',
+                researchUrl: 'https://gamewith.net/genshin-impact/article/show/72196', researchLabel: 'GameWith',
+                farmInfo: 'Ascension items: Winter Icelea, Radiant Antler, Varunada Lazurite, and Slime drops. Talent books: Moonlight. Weekly talent drop: Mask of the Virtuous Doctor.'
+            },
+            Zibai: {
+                name: 'Zibai', element: 'Geo', weapon: 'Sword', rarity: '5-star',
+                portrait: './genshin-materials-shared/zibai-art.webp',
+                catalog: makeGeoMaterialCatalog({ specialtyName: 'Glaze Lily', specialtyShort: 'GL', specialtyIcon: 'glaze-lily', bossName: 'Remnant of the Dreadwing', bossShort: 'RD', bossIcon: 'remnant-dreadwing', bookName: 'Gold', bookShort: 'TG', bookSlug: 'gold', weeklyName: 'Ascended Sample: Queen', weeklyShort: 'ASQ', weeklyIcon: 'ascended-sample-queen' }),
+                ascensionPhases: makeGeoAscensionPhases(), talentLevels: makeGeoTalentLevels(),
+                idleVideo: './zibai-idle.mp4', revealVideo: './zibai-presentation.mp4',
+                researchUrl: 'https://gamewith.net/genshin-impact/article/show/72197', researchLabel: 'GameWith',
+                farmInfo: 'Ascension: 168 Glaze Lilies and 46 Remnants of the Dreadwing (Lord of the Hidden Depths). Farm Gold talent books at Taishan Mansion (Wednesday, Saturday, Sunday); Ascended Sample: Queen drops in The Game Before the Gate weekly domain.'
+            },
+            Linnea: {
+                name: 'Linnea', element: 'Geo', weapon: 'Bow', rarity: '5-star',
+                portrait: './genshin-materials-shared/linnea-art.webp',
+                catalog: makeGeoMaterialCatalog({ specialtyName: 'Etherwing Moth', specialtyShort: 'EM', specialtyIcon: 'etherwing-moth', bossName: 'Plume of the Fallen Watcher', bossShort: 'PFW', bossIcon: 'plume-fallen-watcher', bookName: 'Vagrancy', bookShort: 'TV', bookSlug: 'vagrancy', weeklyName: 'Elixir of the Heretic', weeklyShort: 'EH', weeklyIcon: 'elixir-heretic' }),
+                ascensionPhases: makeGeoAscensionPhases(), talentLevels: makeGeoTalentLevels(),
+                idleVideo: './linnea-idle.mp4', revealVideo: './linnea-presentation.mp4',
+                researchUrl: 'https://gamewith.net/genshin-impact/article/show/73618', researchLabel: 'GameWith',
+                farmInfo: 'Ascension: 168 Etherwing Moths and 46 Plumes of the Fallen Watcher. Farm Vagrancy talent books at Domain of Mastery: Overturned Roots (Wednesday, Saturday, Sunday); Elixir of the Heretic drops from the Watchers: Fallen Vigil weekly boss.'
+            }
+        };
+        activeMaterialProfile = materialProfiles.Columbina;
+
         let currentMaterialMode = 'ascension';
         let hasStartedMaterialPresentation = false;
         let presentationSequence = 0;
@@ -3590,7 +3661,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             if (!hasStartedMaterialPresentation || bubbleField.dataset.presentationSequence !== activeSequence || bubbleField.dataset.bubblesShownFor === activeSequence) return;
             bubbleField.dataset.bubblesShownFor = activeSequence;
             bubbleField.classList.remove('hidden');
-            setPresentationStatus('Materials are appearing as Columbina opens her hand…');
+            setPresentationStatus(`Materials are appearing as ${activeMaterialProfile.name} opens her hand…`);
         }
 
         function trackMaterialBubbleReveal(sequence) {
@@ -3624,7 +3695,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             materialsTalentField.classList.toggle('hidden', !talentMode);
         }
 
-        function calculateColumbinaMaterials() {
+        function calculateMaterials() {
             const from = Number(materialsLevelFrom.value);
             const to = Number(materialsLevelTo.value);
             const counts = new Map();
@@ -3635,19 +3706,19 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             };
 
             if (currentMaterialMode === 'ascension') {
-                columbinaAscensionPhases.forEach((phase) => {
+                activeMaterialProfile.ascensionPhases.forEach((phase) => {
                     if (phase.level >= from && phase.level < to) addCosts(phase.costs);
                 });
             } else {
                 const multiplier = materialsTalentSelect.value === 'all' ? 3 : 1;
-                columbinaTalentLevels.forEach((level) => {
+                activeMaterialProfile.talentLevels.forEach((level) => {
                     if (level.level > from && level.level <= to) addCosts(level.costs, multiplier);
                 });
             }
 
             return [...counts.entries()]
                 .filter(([, amount]) => amount > 0)
-                .map(([key, amount]) => ({ ...columbinaMaterialCatalog[key], amount }))
+                .map(([key, amount]) => ({ ...activeMaterialProfile.catalog[key], amount }))
                 .sort((a, b) => (a.name === 'Mora' ? -1 : b.name === 'Mora' ? 1 : a.name.localeCompare(b.name)));
         }
 
@@ -3658,7 +3729,11 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             const fallback = document.createElement('span');
             fallback.className = 'material-icon-fallback';
             fallback.textContent = item.short;
-            fallback.hidden = true;
+            fallback.hidden = Boolean(item.icon);
+            if (!item.icon) {
+                wrapper.append(fallback);
+                return wrapper;
+            }
             const image = document.createElement('img');
             image.src = item.icon;
             image.alt = '';
@@ -3673,7 +3748,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         }
 
         function renderMaterialResults() {
-            const items = calculateColumbinaMaterials();
+            const items = calculateMaterials();
             bubbleField.replaceChildren();
             materialResultList.replaceChildren();
             items.forEach((item, index) => {
@@ -3745,7 +3820,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             bubbleField.dataset.bubblesShownFor = '';
             bubbleField.classList.add('hidden');
             materialResults.classList.add('hidden');
-            setPresentationStatus('Watch Columbina open her hand. The materials will appear with the motion.');
+            setPresentationStatus(`Watch ${activeMaterialProfile.name} open her hand. The materials will appear with the motion.`);
             try { revealVideo.currentTime = 0; } catch (_) { /* Video metadata is still loading. */ }
 
             let revealTimeout = null;
@@ -3772,7 +3847,6 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                     if (sequence !== presentationSequence) return;
                     revealVideo.classList.add('is-visible');
                     // Keep the looping idle clip visible underneath the presentation fade.
-                    // This prevents the static poster from flashing through during the handoff.
                 });
             };
 
@@ -3801,20 +3875,63 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         }
 
         function preloadRevealAfterIdleReady() {
-            if (!document.body.classList.contains('materials-mode') || columbinaPlanner.classList.contains('hidden')) return;
+            if (!document.body.classList.contains('materials-mode') || materialsPlanner.classList.contains('hidden')) return;
             revealVideo.preload = 'auto';
             if (revealVideo.readyState < 2) revealVideo.load();
         }
 
-        function openColumbinaPlanner() {
-            columbinaBanner.classList.add('hidden');
-            columbinaPlanner.classList.remove('hidden');
-            columbinaPlanner.setAttribute('aria-hidden', 'false');
+        function selectMaterialProfile(name) {
+            const profile = materialProfiles[name];
+            if (!profile) return false;
+            presentationSequence += 1;
+            clearTimeout(replayTimer);
+            idleVideo.pause();
+            revealVideo.pause();
+            idleVideo.removeEventListener('canplay', preloadRevealAfterIdleReady);
+            idleVideo.preload = 'none';
+            revealVideo.preload = 'none';
+            revealVideo.onerror = null;
+            activeMaterialProfile = profile;
+
+            const idleSource = idleVideo.querySelector('source');
+            const revealSource = revealVideo.querySelector('source');
+            if (idleSource) idleSource.src = profile.idleVideo;
+            if (revealSource) revealSource.src = profile.revealVideo;
+            idleVideo.load();
+            revealVideo.load();
+
+            materialsVideoFrame.dataset.character = profile.name.toLowerCase();
+            materialsVideoFrame.setAttribute('aria-label', `${profile.name} materials presentation`);
+            idleVideo.setAttribute('aria-label', `${profile.name} idle animation`);
+            revealVideo.setAttribute('aria-label', `${profile.name} materials presentation animation`);
+            materialsFarmInfo.textContent = profile.farmInfo;
+            materialsResearchLink.href = profile.researchUrl;
+            materialsResearchLink.textContent = profile.researchLabel;
+
+            currentMaterialMode = 'ascension';
+            materialModeButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.materialMode === currentMaterialMode)));
+            populateMaterialSelect(materialsLevelFrom, [1, 20, 40, 50, 60, 70, 80], 1);
+            populateMaterialSelect(materialsLevelTo, [20, 40, 50, 60, 70, 80, 90], 90);
+            configureMaterialRange();
+            materialsTalentSelect.value = 'skill';
+            materialCharacterCards.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.materialCharacter === profile.name)));
             hasStartedMaterialPresentation = false;
             bubbleField.classList.add('hidden');
             materialResults.classList.add('hidden');
-            setPresentationStatus('Columbina is ready. Choose your upgrade and continue to reveal the items.');
-            warmColumbinaMaterialIcons(currentMaterialMode);
+            materialResultList.replaceChildren();
+            warmMaterialIcons();
+            return true;
+        }
+
+        function openMaterialsPlanner() {
+            materialsCharacterGrid.classList.add('hidden');
+            materialsPlanner.classList.remove('hidden');
+            materialsPlanner.setAttribute('aria-hidden', 'false');
+            hasStartedMaterialPresentation = false;
+            bubbleField.classList.add('hidden');
+            materialResults.classList.add('hidden');
+            setPresentationStatus(`${activeMaterialProfile.name} is ready. Choose your upgrade and continue to reveal the items.`);
+            warmMaterialIcons();
             idleVideo.preload = 'auto';
             revealVideo.preload = 'none';
             idleVideo.removeEventListener('canplay', preloadRevealAfterIdleReady);
@@ -3827,7 +3944,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             showIdleVideo(true);
         }
 
-        function returnToColumbinaBanner() {
+        function returnToMaterialCharacterGrid() {
             presentationSequence += 1;
             clearTimeout(replayTimer);
             idleVideo.pause();
@@ -3837,11 +3954,11 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             revealVideo.load();
             bubbleField.classList.add('hidden');
             materialResults.classList.add('hidden');
-            columbinaPlanner.classList.add('hidden');
-            columbinaPlanner.setAttribute('aria-hidden', 'true');
-            columbinaBanner.classList.remove('hidden');
+            materialsPlanner.classList.add('hidden');
+            materialsPlanner.setAttribute('aria-hidden', 'true');
+            materialsCharacterGrid.classList.remove('hidden');
             hasStartedMaterialPresentation = false;
-            columbinaBanner.focus();
+            materialCharacterCards.find((button) => button.dataset.materialCharacter === activeMaterialProfile.name)?.focus();
         }
 
         function showMaterialsView(show) {
@@ -3869,15 +3986,17 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                 idleVideo.removeEventListener('canplay', preloadRevealAfterIdleReady);
                 revealVideo.preload = 'none';
                 revealVideo.load();
-            } else if (!columbinaPlanner.classList.contains('hidden') && materialResults.classList.contains('hidden')) {
+            } else if (!materialsPlanner.classList.contains('hidden') && materialResults.classList.contains('hidden')) {
                 preloadRevealAfterIdleReady();
                 if (hasStartedMaterialPresentation) replayMaterialPresentation();
                 else showIdleVideo(false);
             }
         }
 
-        columbinaBanner.addEventListener('click', openColumbinaPlanner);
-        materialsBackButton.addEventListener('click', returnToColumbinaBanner);
+        materialCharacterCards.forEach((button) => button.addEventListener('click', () => {
+            if (selectMaterialProfile(button.dataset.materialCharacter)) openMaterialsPlanner();
+        }));
+        materialsBackButton.addEventListener('click', returnToMaterialCharacterGrid);
         materialsNavBtn.addEventListener('click', () => {
             const show = materialsExperience.classList.contains('hidden');
             showMaterialsView(show);
@@ -3885,7 +4004,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         });
         materialModeButtons.forEach((button) => button.addEventListener('click', () => {
             currentMaterialMode = button.dataset.materialMode;
-            warmColumbinaMaterialIcons(currentMaterialMode);
+            warmMaterialIcons();
             materialModeButtons.forEach((choice) => choice.setAttribute('aria-pressed', String(choice === button)));
             configureMaterialRange();
             if (hasStartedMaterialPresentation) replayMaterialPresentation();
@@ -3923,9 +4042,16 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         populateMaterialSelect(materialsLevelFrom, [1, 20, 40, 50, 60, 70, 80], 1);
         populateMaterialSelect(materialsLevelTo, [20, 40, 50, 60, 70, 80, 90], 90);
         configureMaterialRange();
-        columbinaBannerImage.addEventListener('error', () => {
-            columbinaBannerImage.src = getCharacterPfp('Columbina');
-        }, { once: true });
+        materialCharacterCards.forEach((button) => {
+            const profile = materialProfiles[button.dataset.materialCharacter];
+            const image = button.querySelector('[data-material-character-image]');
+            if (!profile || !image) return;
+            image.addEventListener('error', () => { image.hidden = true; }, { once: true });
+            const portrait = profile.portrait || getCharacterPfp(profile.name);
+            if (!portrait) return;
+            image.src = portrait;
+            image.hidden = false;
+        });
 
         updateActiveFilterTags();
         renderCards();

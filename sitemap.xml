@@ -12,13 +12,13 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/coregenshin</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://coregg.pages.dev/coregenshin-builds</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/coregenshin-builds</loc>
+    <loc>https://coregg.pages.dev/coregenshin</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -64,6 +64,72 @@
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-01/irminsul.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-descender.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-03/fatui.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-03/snezhnaya.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-03/song-of-the-welkin-moon.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-03/the-seven.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-anastasya.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-danica.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-new-world-atlas.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-04/quest-the-world-she-loves.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coregg.pages.dev/lore-entries-04/quest-to-a-dawn-unstained.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coregg.pages.dev/lore-entries-01/before-sun-and-moon.html</loc>
@@ -342,12 +408,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/irminsul.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://coregg.pages.dev/lore-entries-01/khaenriah.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -379,12 +439,6 @@
   </url>
   <url>
     <loc>https://coregg.pages.dev/lore-entries-01/lore-decarabian.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-descender.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1110,12 +1164,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/fatui.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://coregg.pages.dev/lore-entries-03/gnoses.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1194,18 +1242,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/snezhnaya.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/song-of-the-welkin-moon.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://coregg.pages.dev/lore-entries-03/sumeru-akademiya.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1225,12 +1261,6 @@
   </url>
   <url>
     <loc>https://coregg.pages.dev/lore-entries-03/teyvat.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/the-seven.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

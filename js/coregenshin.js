@@ -316,6 +316,21 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
     "Disenchantment in Deep Shadow": 5
 };
 
+        Object.assign(teamCompImages, {
+            Wriothesley: './genshin-builds-snezhnaya/wriothesley-team.png',
+            Anastasya: './genshin-builds-snezhnaya/anastasya-team.webp',
+            Danica: './genshin-builds-snezhnaya/danica-team.webp'
+        });
+        Object.assign(assetImages, {
+            "Wolf's Gravestone": './genshin-builds-snezhnaya/wolf-gravestone.png',
+            "Ultimate Overlord's Mega Magic Sword": './genshin-builds-snezhnaya/ultimate-overlord.png',
+            'Blade of Atonement': './genshin-builds-snezhnaya/blade-of-atonement.png',
+            "King's Squire": './genshin-builds-snezhnaya/kings-squire.png',
+            'Breezeborne Refrain': './genshin-builds-snezhnaya/breezeborne-refrain.png',
+            Silverdawn: './genshin-builds-snezhnaya/silverdawn.webp',
+            'Torrents of Spring': './genshin-builds-snezhnaya/torrents-of-spring.webp',
+            'Epochal Advent': './genshin-builds-snezhnaya/epochal-advent.png'
+        });
         const teamPfpAliases = {
             'Kaedehara Kazuha': 'Kazuha',
             'Alhaitham': 'Alhaitam',
@@ -342,6 +357,14 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
 
         function getVisualAsset(name) {
             return assetImages[name] || assetImages[normalizeAssetName(name)] || null;
+        }
+
+        function buildItemVisual(item, character, kind) {
+            const image = getVisualAsset(item.name) || item.img;
+            if (character.guideSources && (!image || image === PLACEHOLDER_IMG)) {
+                return `<i class="fa-solid ${kind === 'weapon' ? 'fa-khanda' : 'fa-gem'}" aria-hidden="true"></i>`;
+            }
+            return `<img src="${image}" alt="${item.name}" class="slot-img" loading="lazy" decoding="async">`;
         }
 
         function getCharacterPfp(name) {
@@ -2974,6 +2997,67 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
 
         characters.push(...addedCharacters);
 
+        characters.push(
+            {
+                id: 'anastasya', name: 'Anastasya', element: 'Cryo', elementColor: '#9feaff', rarity: 5,
+                role: 'On-Field DPS / Sub-DPS / Support', weaponType: 'Bow', title: 'Frostcrown Revival',
+                constellation: 'Autocratrix Anastasis', loreQuote: 'Look. This world is still a beautiful place.',
+                image: './genshin-builds-snezhnaya/anastasya.webp',
+                introGuide: 'Anastasya uses her Cryo Gnosis to enhance Stellar reactions. Hold her Skill for the on-field Blessing of Honor, or tap it for the off-field Blessing of Love. Build ATK and CRIT, and use enough Energy Recharge to cast her Burst each rotation.',
+                talentPriority: 'Elemental Burst > Elemental Skill > Normal Attack',
+                buildNotes: 'Epochal Advent suits Cryo Stellar damage. Disenchantment in Deep Shadow is an alternative for Stellar-Conduct, and Heart of the Furnace can support the team. ATK% helps her Stellar damage because ordinary Cryo DMG bonuses do not increase it.',
+                bestWeapon: { name: 'Silverdawn', img: './genshin-builds-snezhnaya/silverdawn.webp' },
+                altWeapons: [ { name: 'Polar Star', img: PLACEHOLDER_IMG }, { name: "King's Squire (F2P)", img: PLACEHOLDER_IMG }, { name: 'Breezeborne Refrain (support)', img: PLACEHOLDER_IMG } ],
+                bestArtifact: { name: 'Epochal Advent (4-Piece)', img: './genshin-builds-snezhnaya/epochal-advent.png' },
+                altArtifacts: [ { name: 'Disenchantment in Deep Shadow (4-Piece)', img: PLACEHOLDER_IMG }, { name: 'Heart of the Furnace (4-Piece, support)', img: PLACEHOLDER_IMG } ],
+                sands: 'ATK% / Energy Recharge', goblet: 'ATK%', circlet: 'CRIT Rate / CRIT DMG',
+                stats: [ { label: 'ATK', value: '1,800–2,200+ (support)' }, { label: 'Energy Recharge', value: '100–125% with Cryo particles, adjust to team' }, { label: 'CRIT Rate', value: '45–60% with Epochal Advent' }, { label: 'CRIT DMG', value: '120–160%+' } ],
+                teams: [
+                    { label: 'On-Field Stellar-Conduct', members: ['Danica', 'Yae Miko', 'Odette'], note: 'Set up the off-field abilities first, then hold Anastasya’s Skill and use her Burst during her damage window.' },
+                    { label: 'Stellar Swirl', members: ['Sucrose', 'Faruzan', 'Vodyanitsa'], note: 'Anastasya supplies Cryo while the Anemo teammates trigger Stellar Swirl.' },
+                    { label: 'Off-Field Support for Mitya', members: ['Mitya', 'Danica', 'Odette'], note: 'Tap Anastasya’s Skill and use her Burst before switching to the on-field Electro attacker.' }
+                ],
+                constellations: [
+                    { name: 'C1: To Years Past, To Hearts Still Alight', desc: 'Enhances Accolades with ATK or Elemental Mastery and increases their value when Anastasya is Sealed.' },
+                    { name: 'C2: To Winter, All Who Taste Its Bite', desc: 'Boosts Stellar Glimmer CRIT DMG for the party in Love or enhances her attacks in Honor. Also elevates party Stellar Glimmer damage.' },
+                    { name: 'C3: To White Nights, Set Our Grief Afire', desc: 'Increases Elemental Burst level by 3.' },
+                    { name: "C4: To Tyrants, Sing The Rebel's Choir", desc: 'Increases the CRIT DMG, ATK and Elemental Mastery bonuses from Accolades to 130% of their original values.' },
+                    { name: "C5: March On, Till Rot's Last Ember Dies", desc: 'Increases Elemental Skill level by 3.' },
+                    { name: 'C6: Look Up, a Dawn Unstained Shall Rise', desc: 'Enhances the next special attack according to her Blessing and elevates Stellar Glimmer damage.' }
+                ],
+                guideSources: [ ['GameWith build guide', 'https://gamewith.net/genshin-impact/article/show/25145'], ['Team guide', 'https://gamewith.net/genshin-impact/article/show/78430'] ]
+            },
+            {
+                id: 'danica', name: 'Danica', element: 'Electro', elementColor: '#a970ed', rarity: 5,
+                role: 'Support / Shielder / Sub-DPS', weaponType: 'Claymore', title: "Winter Palace's Attendant Shadow",
+                constellation: 'Orcinus Orca', loreQuote: 'Steel Sheathed in Courtly Poise',
+                image: './genshin-builds-snezhnaya/danica.webp',
+                introGuide: 'Danica summons a Storm Anchor that applies Electro and reduces resistance. For support, switch her in when Will to Cleanse is full to enter Maid: Royal Guard, then use her Burst to buff party ATK. Maid: Cleaner offers an on-field damage option.',
+                talentPriority: 'Elemental Burst > Elemental Skill > Normal Attack (support)',
+                buildNotes: 'For support, use Tenacity of the Millelith and enough Energy Recharge to Burst each rotation. ATK strengthens her shield and party buff. For on-field damage, use Disenchantment in Deep Shadow with CRIT.',
+                bestWeapon: { name: 'Torrents of Spring', img: './genshin-builds-snezhnaya/torrents-of-spring.webp' },
+                altWeapons: [ { name: "Wolf's Gravestone", img: PLACEHOLDER_IMG }, { name: "Ultimate Overlord's Mega Magic Sword (event)", img: PLACEHOLDER_IMG }, { name: 'Blade of Atonement (F2P)', img: PLACEHOLDER_IMG } ],
+                bestArtifact: { name: 'Tenacity of the Millelith (4-Piece)', img: PLACEHOLDER_IMG },
+                altArtifacts: [ { name: 'Heart of the Furnace (4-Piece)', img: PLACEHOLDER_IMG }, { name: 'Disenchantment in Deep Shadow (4-Piece, on-field)', img: PLACEHOLDER_IMG } ],
+                sands: 'Energy Recharge / ATK%', goblet: 'ATK%', circlet: 'ATK% (support) / CRIT (on-field)',
+                stats: [ { label: 'ATK', value: 'Up to 4,000 in combat for full Burst buff' }, { label: 'Energy Recharge', value: '140–200% as needed for support' }, { label: 'CRIT', value: 'Prioritize for on-field damage' }, { label: 'Talent focus', value: 'Burst, then Skill' } ],
+                teams: [
+                    { label: 'Stellar-Conduct with Anastasya', members: ['Anastasya', 'Yae Miko', 'Odette'], note: 'Summon the anchor, then let Cryo hits charge Will to Cleanse. Switch to Danica when it is full and use her Burst in Royal Guard form.' },
+                    { label: 'Stellar-Conduct with Sandrone', members: ['Sandrone', 'Yae Miko', 'Odette'], note: 'Use Danica’s anchor to maintain Electro and return to her when Royal Guard is ready.' },
+                    { label: 'Cryo DPS alternative', members: ['Wriothesley', 'Fischl', 'Odette'], note: 'Danica’s shield can help protect Wriothesley during his field time.' }
+                ],
+                constellations: [
+                    { name: 'C1: Service in the Frozen Palace', desc: 'Restores 20 Energy after her special Skill and strengthens her Burst enhancements.' },
+                    { name: 'C2: Stillness Amid Searing Sands', desc: 'Allows immediate use of Will to Protect on entering combat and grants extra Stellar-Conduct damage through Raise a Chorus.' },
+                    { name: 'C3: Shadow in a Forest of Blades', desc: 'Increases Elemental Burst level by 3.' },
+                    { name: 'C4: Shield in the Bitter Cold', desc: 'Restores Energy to teammates when the shielded active character deals Stellar-Conduct damage.' },
+                    { name: 'C5: Mediation Amid Discord', desc: 'Increases Elemental Skill level by 3.' },
+                    { name: 'C6: The Star That Wakes Ere Dawn Breaks', desc: 'Elevates party Stellar-Conduct damage and enhances Royal Guard or Cleaner according to her form.' }
+                ],
+                guideSources: [ ['GameWith build guide', 'https://gamewith.net/genshin-impact/article/show/76473'], ['Team guide', 'https://gamewith.net/genshin-impact/article/show/78431'] ]
+            }
+        );
+
         const hexToRgb = (hex) => {
             const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
             return result ? `${parseInt(result[1], 16)}, ${parseInt(result[2], 16)}, ${parseInt(result[3], 16)}` : '204, 165, 116';
@@ -3038,7 +3122,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         function checkRoleMatch(charRole, filterRole) {
             if (filterRole === 'All') return true;
             const lower = charRole.toLowerCase();
-            if (filterRole === 'DPS') return lower.includes('dps') && !lower.includes('sub-dps');
+            if (filterRole === 'DPS') return lower.includes('on-field') && lower.includes('dps') || lower.includes('dps') && !lower.includes('sub-dps');
             if (filterRole === 'Support') return lower.includes('sub-dps') || lower.includes('support') || lower.includes('buffer') || lower.includes('battery') || lower.includes('enabler') || lower.includes('cc');
             if (filterRole === 'Healer') return lower.includes('healer') || lower.includes('shielder');
             return false;
@@ -3164,7 +3248,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             const altWeaponsHtml = char.altWeapons.map(w => `
                 <div class="stat-row alt">
                     <div class="icon-circle">
-                        <img src="${getVisualAsset(w.name) || w.img}" alt="${w.name}" class="slot-img" loading="lazy" decoding="async">
+                        ${buildItemVisual(w, char, 'weapon')}
                     </div>
                     <div class="stat-row-content">
                         <span class="stat-row-label"><i class="fa-solid fa-scale-balanced"></i> Strong Alternative</span>
@@ -3176,7 +3260,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             const altArtifactsHtml = (char.altArtifacts || []).slice(0, 2).map(a => `
                 <div class="stat-row alt">
                     <div class="icon-circle">
-                        <img src="${getVisualAsset(a.name) || a.img}" alt="${a.name}" class="slot-img" loading="lazy" decoding="async">
+                        ${buildItemVisual(a, char, 'artifact')}
                     </div>
                     <div class="stat-row-content">
                         <span class="stat-row-label">Alternative Option</span>
@@ -3194,7 +3278,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                     `<span class="team-badge badge-4"><img src="${elemIcons.Dendro}" referrerpolicy="no-referrer" data-element="Dendro" class="elem-svg" alt="Dendro" loading="lazy" decoding="async"> F2P Friendly</span>`
                 ];
                 
-                const rankBadge = badges[idx] || badges[2];
+                const rankBadge = char.guideSources ? '' : (badges[idx] || badges[2]);
 
                 const membersHtml = team.members.map(m => `
                     <div class="member-box">
@@ -3221,6 +3305,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                             <div class="team-plus"><i class="fa-solid fa-plus"></i></div>
                             ${membersHtml}
                         </div>
+                        ${team.note ? `<p class="team-note">${team.note}</p>` : ''}
                     </div>
                 `;
             }).join('');
@@ -3263,6 +3348,8 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                         <div id="panel-details" class="modal-panel-content active">
                             <div class="intro-text-box">
                                 <p style="color: var(--gi-textLight); font-family: 'Nunito', sans-serif;">${char.introGuide}</p>
+                                ${char.guideSources ? `<p>Talent priority: ${char.talentPriority}</p><p>Sources: ${char.guideSources.map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`).join(' · ')}</p>` : ''}
+                                ${char.buildNotes ? `<p>${char.buildNotes}</p>` : ''}
                             </div>
 
                             <h3 class="panel-header"><i class="fa-solid fa-scroll"></i> ${char.title}</h3>
@@ -3290,7 +3377,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                             <div>
                                 <div class="stat-row">
                                     <div class="icon-circle">
-                                        <img src="${getVisualAsset(char.bestWeapon.name) || char.bestWeapon.img}" alt="${char.bestWeapon.name}" class="slot-img" loading="lazy" decoding="async">
+                                        ${buildItemVisual(char.bestWeapon, char, 'weapon')}
                                     </div>
                                     <div class="stat-row-content">
                                         <span class="stat-row-label"><i class="fa-solid fa-crown"></i> Best in Slot</span>
@@ -3315,7 +3402,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                             <div style="margin-bottom: 1.5rem;">
                                 <div class="stat-row">
                                     <div class="icon-circle">
-                                        <img src="${getVisualAsset(char.bestArtifact.name) || char.bestArtifact.img}" alt="${char.bestArtifact.name}" class="slot-img" loading="lazy" decoding="async">
+                                        ${buildItemVisual(char.bestArtifact, char, 'artifact')}
                                     </div>
                                     <div class="stat-row-content">
                                         <span class="stat-row-label">Best Artifact Set</span>
@@ -3511,10 +3598,16 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         const materialsBackButton = document.getElementById('materialsBackButton');
         const idleVideo = document.getElementById('materialsIdleVideo');
         const revealVideo = document.getElementById('materialsRevealVideo');
-        idleVideo.muted = true;
-        idleVideo.defaultMuted = true;
-        revealVideo.muted = true;
-        revealVideo.defaultMuted = true;
+        [idleVideo, revealVideo].forEach((video) => {
+            const muteVideo = () => {
+                if (!video.muted) video.muted = true;
+                if (video.volume !== 0) video.volume = 0;
+            };
+            video.defaultMuted = true;
+            muteVideo();
+            video.addEventListener('volumechange', muteVideo);
+            video.addEventListener('play', muteVideo);
+        });
         const materialsVideoFrame = document.getElementById('materialsVideoFrame');
         const bubbleField = document.getElementById('materialBubbleField');
         const presentationStatus = document.getElementById('materialPresentationStatus');
@@ -3624,6 +3717,35 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             { level: 9, costs: { mora: 450000, frostEtched: 9, weekly: 2, philosophies: 12 } },
             { level: 10, costs: { mora: 700000, frostEtched: 12, weekly: 2, philosophies: 16, crown: 1 } }
         ];
+        const makeSnezhnayaMaterialProfile = ({ name, element, weapon, gems, gemSlug, common, specialty, boss, books, weekly, researchUrl, farmInfo, revealTime, presentationStyle }) => {
+            const icon = (slug) => './genshin-materials-snezhnaya/' + slug + '.png';
+            const item = (name, slug, short) => ({ name, icon: icon(slug), short });
+            const catalog = {
+                mora: columbinaMaterialCatalog.mora,
+                crown: columbinaMaterialCatalog.crown,
+                specialty: item(specialty[0], specialty[1], 'LS'),
+                boss: item(boss[0], boss[1], 'WB'),
+                sliver: item(gems + ' Sliver', gemSlug + '-sliver', 'GS'),
+                fragment: item(gems + ' Fragment', gemSlug + '-fragment', 'GF'),
+                chunk: item(gems + ' Chunk', gemSlug + '-chunk', 'GC'),
+                gemstone: item(gems + ' Gemstone', gemSlug + '-gemstone', 'GG'),
+                tattered: item(common[0][0], common[0][1], 'C1'),
+                immaculate: item(common[1][0], common[1][1], 'C2'),
+                frostEtched: item(common[2][0], common[2][1], 'C3'),
+                teachings: item('Teachings of ' + books, 'teachings-' + books.toLowerCase(), 'T'),
+                guide: item('Guide to ' + books, 'guide-' + books.toLowerCase(), 'G'),
+                philosophies: item('Philosophies of ' + books, 'philosophies-' + books.toLowerCase(), 'P'),
+                weekly: item(weekly[0], weekly[1], 'WB')
+            };
+            return {
+                name, element, weapon, rarity: '5-star', catalog, revealTime, presentationStyle,
+                portrait: './genshin-materials-snezhnaya/' + name.toLowerCase() + '-splash.png',
+                ascensionPhases: makeGeoAscensionPhases(), talentLevels: makeGeoTalentLevels(),
+                idleVideo: './genshin-materials-' + name.toLowerCase() + '-media/idle.mp4',
+                revealVideo: './genshin-materials-' + name.toLowerCase() + '-media/presentation.mp4',
+                researchUrl, researchLabel: 'GameWith material guide', farmInfo
+            };
+        };
         const materialProfiles = {
             Columbina: {
                 name: 'Columbina', element: 'Hydro', weapon: 'Catalyst', rarity: '5-star',
@@ -3638,7 +3760,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                 portrait: './genshin-materials-shared/zibai-art.webp',
                 catalog: makeGeoMaterialCatalog({ specialtyName: 'Glaze Lily', specialtyShort: 'GL', specialtyIcon: 'glaze-lily', bossName: 'Remnant of the Dreadwing', bossShort: 'RD', bossIcon: 'remnant-dreadwing', bookName: 'Gold', bookShort: 'TG', bookSlug: 'gold', weeklyName: 'Ascended Sample: Queen', weeklyShort: 'ASQ', weeklyIcon: 'ascended-sample-queen' }),
                 ascensionPhases: makeGeoAscensionPhases(), talentLevels: makeGeoTalentLevels(),
-                idleVideo: './zibai-idle.mp4', revealVideo: './zibai-presentation.mp4',
+                idleVideo: './genshin-materials-zibai-media/idle.mp4', revealVideo: './genshin-materials-zibai-media/presentation.mp4',
                 researchUrl: 'https://gamewith.net/genshin-impact/article/show/72197', researchLabel: 'GameWith',
                 farmInfo: 'Ascension: 168 Glaze Lilies and 46 Remnants of the Dreadwing (Lord of the Hidden Depths). Farm Gold talent books at Taishan Mansion (Wednesday, Saturday, Sunday); Ascended Sample: Queen drops in The Game Before the Gate weekly domain.'
             },
@@ -3647,10 +3769,39 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                 portrait: './genshin-materials-shared/linnea-art.webp',
                 catalog: makeGeoMaterialCatalog({ specialtyName: 'Etherwing Moth', specialtyShort: 'EM', specialtyIcon: 'etherwing-moth', bossName: 'Plume of the Fallen Watcher', bossShort: 'PFW', bossIcon: 'plume-fallen-watcher', bookName: 'Vagrancy', bookShort: 'TV', bookSlug: 'vagrancy', weeklyName: 'Elixir of the Heretic', weeklyShort: 'EH', weeklyIcon: 'elixir-heretic' }),
                 ascensionPhases: makeGeoAscensionPhases(), talentLevels: makeGeoTalentLevels(),
-                idleVideo: './linnea-idle.mp4', revealVideo: './linnea-presentation.mp4',
+                idleVideo: './genshin-materials-linnea-media/idle.mp4', revealVideo: './genshin-materials-linnea-media/presentation.mp4',
                 researchUrl: 'https://gamewith.net/genshin-impact/article/show/73618', researchLabel: 'GameWith',
                 farmInfo: 'Ascension: 168 Etherwing Moths and 46 Plumes of the Fallen Watcher. Farm Vagrancy talent books at Domain of Mastery: Overturned Roots (Wednesday, Saturday, Sunday); Elixir of the Heretic drops from the Watchers: Fallen Vigil weekly boss.'
-            }
+            },
+            Anastasya: makeSnezhnayaMaterialProfile({
+                name: 'Anastasya', element: 'Cryo', weapon: 'Bow',
+                gems: 'Shivada Jade', gemSlug: 'shivada',
+                specialty: ['Fairy Wormwood', 'fairy-wormwood'],
+                boss: ['Shattered Stability Anchor', 'shattered-stability-anchor'],
+                common: [
+                    ['Chimeric Core', 'chimeric-core'],
+                    ['Symbiotic Chimeric Nucleus', 'symbiotic-chimeric-nucleus'],
+                    ['Prime Chimeric Nexus', 'prime-chimeric-nexus']
+                ],
+                books: 'Charity', weekly: ["Effulgent Illusion's Crown", 'effulgent-illusions-crown'],
+                researchUrl: 'https://gamewith.net/genshin-impact/article/show/78434',
+                farmInfo: 'Fairy Wormwood grows in Teplo Oasis. Shattered Stability Anchor drops from the Wavebinder, and Chimeric materials come from Aberrant Chimeric Monsters. Charity books are available at Relics of the Frozen Grace on Monday, Thursday and Sunday. Effulgent Illusion’s Crown drops from the Matrix of Eternally Transcendent Algorithms.'
+            }),
+            Danica: makeSnezhnayaMaterialProfile({
+                name: 'Danica', element: 'Electro', weapon: 'Claymore',
+                revealTime: 0.86, presentationStyle: 'crossed-arms',
+                gems: 'Vajrada Amethyst', gemSlug: 'vajrada',
+                specialty: ['Flockingweed', 'flockingweed'],
+                boss: ['Damaged Flint', 'damaged-flint'],
+                common: [
+                    ['Ethereal Glimmershard', 'ethereal-glimmershard'],
+                    ['Ethereal Crystal', 'ethereal-crystal'],
+                    ['Ethereal Crystalscale Stone', 'ethereal-crystalscale-stone']
+                ],
+                books: 'Glory', weekly: ['Twisted Withered Branch', 'twisted-withered-branch'],
+                researchUrl: 'https://gamewith.net/genshin-impact/article/show/78435',
+                farmInfo: 'Flockingweed grows around Fellfrost Peak. Damaged Flint drops from the Chimeric Shellspinner. Ethereal materials come from Fae of Crystalline Flesh, Volkodlaks and Leshies. Glory books are available at Relics of the Frozen Grace on Wednesday, Saturday and Sunday. Twisted Withered Branch drops from Il Dottore.'
+            })
         };
         activeMaterialProfile = materialProfiles.Columbina;
 
@@ -3660,12 +3811,17 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         let replayTimer = 0;
         let archiveHadResults = true;
         const materialBubbleRevealTime = 0.60;
+        function getMaterialRevealTime() {
+            return activeMaterialProfile.revealTime ?? materialBubbleRevealTime;
+        }
         function revealMaterialBubbles(sequence) {
             const activeSequence = String(sequence);
             if (!hasStartedMaterialPresentation || bubbleField.dataset.presentationSequence !== activeSequence || bubbleField.dataset.bubblesShownFor === activeSequence) return;
             bubbleField.dataset.bubblesShownFor = activeSequence;
             bubbleField.classList.remove('hidden');
-            setPresentationStatus(`Materials are appearing as ${activeMaterialProfile.name} opens her hand…`);
+            setPresentationStatus(activeMaterialProfile.presentationStyle === 'crossed-arms'
+                ? 'Danica’s materials are appearing beside her crossed-arms pose…'
+                : `Materials are appearing as ${activeMaterialProfile.name} opens her hand…`);
         }
 
         function trackMaterialBubbleReveal(sequence) {
@@ -3673,7 +3829,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             const checkFrame = (_now, frame) => {
                 if (sequence !== presentationSequence || !hasStartedMaterialPresentation) return;
                 const mediaTime = Number.isFinite(frame?.mediaTime) ? frame.mediaTime : revealVideo.currentTime;
-                if (mediaTime >= materialBubbleRevealTime) {
+                if (mediaTime >= getMaterialRevealTime()) {
                     revealMaterialBubbles(sequence);
                     return;
                 }
@@ -3759,6 +3915,14 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
                 const bubble = document.createElement('span');
                 bubble.className = 'material-bubble';
                 bubble.style.setProperty('--bubble-index', String(index));
+                if (activeMaterialProfile.presentationStyle === 'crossed-arms') {
+                    const row = Math.floor(index / 2);
+                    const rows = Math.ceil(items.length / 2);
+                    const position = rows === 1 ? 50 : 22 + (56 * row / (rows - 1));
+                    bubble.dataset.side = index % 2 === 0 ? 'left' : 'right';
+                    bubble.style.setProperty('--rail-position', position + '%');
+                    bubble.style.setProperty('--bubble-index', String(row * 2 + index % 2));
+                }
                 bubble.title = `${item.name}: ${item.amount.toLocaleString()}`;
                 bubble.append(makeMaterialIcon(item, 'material-bubble-icon'));
                 const count = document.createElement('span');
@@ -3824,7 +3988,9 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             bubbleField.dataset.bubblesShownFor = '';
             bubbleField.classList.add('hidden');
             materialResults.classList.add('hidden');
-            setPresentationStatus(`Watch ${activeMaterialProfile.name} open her hand. The materials will appear with the motion.`);
+            setPresentationStatus(activeMaterialProfile.presentationStyle === 'crossed-arms'
+                ? 'Watch Danica cross her arms as the materials appear on either side.'
+                : `Watch ${activeMaterialProfile.name} open her hand. The materials will appear with the motion.`);
             try { revealVideo.currentTime = 0; } catch (_) { /* Video metadata is still loading. */ }
 
             let revealTimeout = null;
@@ -3905,6 +4071,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
             revealVideo.load();
 
             materialsVideoFrame.dataset.character = profile.name.toLowerCase();
+            materialsVideoFrame.dataset.presentationStyle = profile.presentationStyle || 'hand';
             materialsVideoFrame.setAttribute('aria-label', `${profile.name} materials presentation`);
             idleVideo.setAttribute('aria-label', `${profile.name} idle animation`);
             revealVideo.setAttribute('aria-label', `${profile.name} materials presentation animation`);
@@ -4034,7 +4201,7 @@ const PLACEHOLDER_IMG = "https://imgs.search.brave.com/jNSHTC95w0LTB5G03ugTbOUsP
         });
         revealVideo.addEventListener('timeupdate', () => {
             if (typeof revealVideo.requestVideoFrameCallback === 'function') return;
-            if (revealVideo.currentTime >= materialBubbleRevealTime) revealMaterialBubbles(presentationSequence);
+            if (revealVideo.currentTime >= getMaterialRevealTime()) revealMaterialBubbles(presentationSequence);
         });
         revealVideo.addEventListener('ended', () => {
             if (!hasStartedMaterialPresentation || bubbleField.dataset.presentationSequence !== String(presentationSequence)) return;

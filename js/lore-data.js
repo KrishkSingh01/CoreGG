@@ -13274,5 +13274,159 @@ var COREGG_LORE_DATA = {
   ]
 };
 
+// Version 7.3 records are appended so existing article URLs keep their folders.
+(function updateSnezhnaya(data) {
+  const sources = {
+    act7: { url: "https://genshin.aza.gg/quest/1706", label: "To a Dawn Unstained · quest dialogue" },
+    act8: { url: "https://genshin.aza.gg/quest/1707", label: "The World She Loves · quest dialogue" },
+    anastasya: { url: "https://genshin.aza.gg/character/10000149", label: "Anastasya · character stories and voice lines" },
+    danica: { url: "https://genshin.aza.gg/character/10000147", label: "Danica · character stories and voice lines" },
+    official: { url: "https://www.hoyolab.com/article/47340960", label: "HoYoLAB · Anastasya character introduction" },
+    maid: { url: "https://www.hoyolab.com/article/47351623", label: "HoYoLAB · Danica character introduction" }
+  };
+  const record = (id, title, category, summary, sections, source, extraSources, gameSources, image) => ({
+    id, slug: id, title, region: "snezhnaya", category, classification: "canon",
+    summary, sections, body: sections.flatMap(section => section.paragraphs),
+    keywords: ["Snezhnaya", "Version 7.3", title], gameSources, source, extraSources,
+    addedOn: "2026-12-22", updatedOn: "2026-12-22", ...(image ? { image } : {})
+  });
+  const section = (heading, ...paragraphs) => ({ heading, paragraphs });
+  const art = (name, url) => ({
+    path: "genshin-builds-snezhnaya/" + name.toLowerCase() + ".webp",
+    width: 640, height: 640, alt: name + " character artwork",
+    credit: "Game8 / HoYoverse", sourceUrl: url
+  });
+  const country = data.entries.find(entry => entry.id === "snezhnaya");
+  country.summary = "Snezhnaya is the Cryo Archon’s northern nation and the Fatui’s homeland. Chapter VII follows its institutions, the Hallowing crisis and its people’s response through Version 7.3.";
+  country.sections = [
+    section("A northern nation",
+      "The Tsaritsa rules from Zapolyarny Palace in Snezhnograd. The severe climate shapes settlement and transport. Kresnik’s Torches use Kresnik Kristall for heat, while railways move the resource between communities. Novokitezhgrad is an important mining and refining center with a substantial fae population.",
+      "Version 7.2’s eastern lands include Novokitezhgrad and Wingspan Peak. World quests about the Belyi Tsar and the old fae conflict add historical context to the country’s unification. The accounts come from particular records and characters, whose perspectives can differ."),
+    section("Government and public disagreement",
+      "The Veche, the Fatui and the Druzhna occupy different roles. The Druzhna serves as the Tsaritsa’s guard. The decentralized Rokot movement opposes the energy rationing of Project Stuzha, which redirects resources toward the Armory Palace.",
+      "Project Mistilteinn is a separate research effort. Its participants study Stellar Linchpins and work toward a means of challenging Celestia. The debate over sacrifice in Act VII shows that the Tsaritsa seeks a public decision even though she can overrule the Veche."),
+    section("The Hallowing and the final confrontation",
+      "A Nail of Retribution at Belovodye triggers the Holy Soil phenomenon, also called the Hallowing. After the six Trials of Usurpation, the Heavenly Principles suspend the spread and give the nations 42 days. The leaders refuse to abandon Teyvat.",
+      "In Act VII, the Tsaritsa sacrifices herself to freeze the spread and buy time. Act VIII reveals the Third Descender’s role in protecting her and the fate of the Pyro Gnosis. She returns, and the coalition uses Project Mistilteinn to strike Celestia. The Heavenly Principles remain able to speak and reveal a concern about the New World.",
+      "The immediate Hallowing crisis ends. Reconstruction remains ahead, and the nature of the New World and the future relationship between it and Teyvat remain open."),
+  ];
+  country.body = country.sections.flatMap(section => section.paragraphs);
+  country.gameSources = [
+    "Archon Quest Chapter VII, Acts I–VIII, Versions 7.0–7.3",
+    "Version 7.2 World Quest series: An Ancient Song of Flowing Crystal and Stone Chests",
+    "Character Stories: Anastasya and Danica"
+  ];
+  country.updatedOn = "2026-12-22";
+  country.extraSources = [country.source, ...(country.extraSources || []), sources.act7, sources.anastasya];
+  country.source = sources.act8;
+  const relatedUpdates = {
+    fatui: section("Chapter VII and the Tsaritsa",
+      "The Snezhnaya chapter shows the Fatui as a force founded by the Tsaritsa. Its Harbingers have distinct responsibilities, and the Jester’s account in Act VIII connects the Third Descender, the Gnoses and Anastasya’s survival. The Tsaritsa asks that foreign researchers be returned safely after Project Mistilteinn is completed."),
+    "lore-descender": section("Anastasya and the Third Descender",
+      "Act VIII adds a case in which a native god transcends the rules recorded in the Ley Lines. The Jester explains that the Third Descender preserved Anastasya in a separate seal while the resurrected Tsaritsa became the subject of the restored records. Anastasya later calls herself a Descender. The story does not establish that every powerful outsider meets the same conditions."),
+    irminsul: section("The Atlas and the New World",
+      "In Act VIII the Jester relates the incomplete return of the Third Descender to the burning of Irminsul and the missing Pyro Gnosis. The sibling separately explains that the Loom of Fate can weave Ley Lines and that the Atlas was made from gathered memories. Asmoday helped provide space for the New World."),
+    "welkin-moon": section("After the journey through Nod-Krai",
+      "Chapter VII follows the events of Song of the Welkin Moon. The Traveler travels to Snezhnaya, where the Hallowing and the missing Pyro Gnosis become central. Acts VII and VIII bring the Tsaritsa’s plan to a confrontation with the Heavenly Principles and reveal the birth of the New World."),
+    "the-seven": section("The Cryo Archon’s changed authority",
+      "In Chapter VII Act VIII, Anastasya returns from her sacrifice and describes herself as a Descender. With the Gnoses and her evolved authority of Love, she removes the curse affecting the Hilichurls. Her actions complicate the relationship between divine authority and the rules imposed by the Heavenly Principles.")
+  };
+  for (const [id, update] of Object.entries(relatedUpdates)) {
+    const entry = data.entries.find(item => item.id === id);
+    if (!entry) continue;
+    entry.latestSections = [update];
+    entry.extraSources = [...(entry.extraSources || []), sources.act8];
+    entry.updatedOn = "2026-12-22";
+  }
+  data.entries.push(
+    record("lore-anastasya", "Anastasya, the Tsaritsa", "character-records",
+      "Anastasya is the Cryo Archon of Snezhnaya. Her story explores the authority of Love, the Fatui’s founding and her resistance to the Heavenly Principles.",
+      [
+        section("The Tsaritsa of Snezhnaya",
+          "Anastasya bears the title Frostcrown Revival and the Cryo Gnosis. Her first character story describes a frost spirit who took a humanlike form after speaking with Monomakh. She later served as a herald of the Court of the Pale Star before succeeding him.",
+          "Her character stories place the founding of the Fatui amid conflict with the old fae nobility. In her third year of rule, a noble envoy tried to turn a Fatui commander against her. The commander, once enslaved by the nobility, rejected the offer.",
+          "Her authority of Love raises a difficult question for her. She wants to understand her feelings and the wishes of her people, while the Heavenly Principles treat divine love as a constraint on gods."),
+        section("The seal and the Third Descender",
+          "In Act VIII the Traveler and the Jester examine memories associated with the beast that once brought blizzards to Snezhnaya. The Jester identifies it as an incomplete resurrection of the Third Descender, whose consciousness had been confined in Irminsul and whose body became the Gnoses.",
+          "The Third Descender had placed Anastasya in a separate pocket of spacetime. When the Heavenly Principles erased her and then resurrected a Tsaritsa, the protected Anastasya remained outside the records and rules attached to that resurrection. The Jester explains that this separation allowed her to transcend those constraints."),
+        section("A changed authority",
+          "After returning from her sacrifice, Anastasya identifies herself as a Descender. With the seven Gnoses and her evolved authority, she removes the curse affecting the Hilichurls. The Jester declines a similar release while he still needs his immortality to serve her goal.",
+          "Her confrontation with the Heavenly Principles challenges the idea that divine love justifies destroying civilizations. Afterward she turns to reconstruction and civilian uses of Primordial Essence. Her character story connects the experience of death with a renewed understanding of her own feelings.")
+      ], sources.anastasya, [sources.official, sources.act7, sources.act8],
+      ["Character Stories 1–5", "Archon Quest Chapter VII, Acts VII–VIII"],
+      art("Anastasya", "https://img.game8.co/2kinsk3n3i9kl0r2i55p5xavxb42")),
+    record("lore-danica", "Danica, Head Maid of Zapolyarny Palace", "character-records",
+      "Danica Postelnitskaya serves as the head maid of Zapolyarny Palace. Her family’s service, travels and training explain the composure and strength behind her duties.",
+      [
+        section("The Postelnitskaya family",
+          "Danica is a third-generation palace maid. Her grandmother Pulkheria and her mother taught her court etiquette and expected her to serve the Tsaritsa. Their expectations made her question whether the path was truly her own.",
+          "The Tsaritsa encouraged her desire to see the world. Danica passed the Druzhna assessment and became a disciple of the Captain. Her stories also describe working as a mercenary in Sumeru and learning to bear loss."),
+        section("Service and conviction",
+          "Danica’s voice lines emphasize precision, discretion and attention to guests. Her stories describe her time as a mercenary in Sumeru, where she began to find a path of her own. She credits the Captain with her combat training and with teaching her how to bear loss.",
+          "She describes the maid’s ideal as a quiet source of support. In her account of the journey, she distinguishes her earlier respect for the Tsaritsa from a fuller understanding of the cause the Tsaritsa serves.",
+          "In Chapter VII she welcomes the returning Traveler and Paimon and escorts them to the Tsaritsa. Her presence connects the palace’s daily service with the wider events of Snezhnaya’s crisis.")
+      ], sources.danica, [sources.maid, sources.act7],
+      ["Danica Character Stories and voice lines", "Archon Quest Chapter VII, Act VII"],
+      art("Danica", "https://img.game8.co/n9mgzjljrtmrstec6zokizxc3qrq")),
+    record("quest-to-a-dawn-unstained", "To a Dawn Unstained", "quest-chronicles",
+      "Chapter VII Act VII follows the final days of the 42-day reprieve and the Tsaritsa’s decision to hold back the Hallowing.",
+      [
+        section("The deadline",
+          "The Traveler and Paimon return to Snezhnograd after helping the nations affected by the Hallowing. Danica brings them to Zapolyarny Palace. The deadline set at the Divine Throne has arrived, and the Pyro Gnosis is still missing.",
+          "Anastasya asks about the Exaiphanes Blade as a possible way to break the seal. The Traveler’s account and the investigation connect the missing Gnosis to the wider problem of Celestia’s restrictions."),
+        section("A decision for Snezhnaya",
+          "The Tsaritsa puts her proposed sacrifice before the Veche. She explains that she wants the decision to be the nation’s own. The Rooster agrees to carry out her edict even if history condemns him for it.",
+          "Anastasya uses her power to freeze the spread of Holy Soil, leaving the others a limited chance to finish their work. Act VIII begins with the nation facing her absence and the need to complete Project Mistilteinn.")
+      ], sources.act7, [sources.act8], ["Archon Quest Chapter VII, Act VII", "A Parting Gift", "The End Draws Near"]),
+    record("quest-the-world-she-loves", "The World She Loves", "quest-chronicles",
+      "Chapter VII Act VIII resolves the immediate Hallowing crisis, reveals the Third Descender’s connection to Anastasya and introduces the New World.",
+      [
+        section("Grief and the missing Gnosis",
+          "The Tsaritsa’s sacrifice has delayed the Hallowing. The Traveler and the Jester investigate the beast once associated with Snezhnaya’s blizzards. Its memories and the Pyro Gnosis lead them to the Third Descender.",
+          "The Jester explains that the Descender’s remaining consciousness and a Gnosis could have combined after Irminsul burned. The resulting being was incomplete and was further distorted by the world’s curses. The Tsaritsa had slain the beast without recognizing its identity."),
+        section("Return and preparation",
+          "The Third Descender’s separate seal preserved Anastasya from the erasure that bound the resurrected Tsaritsa. She returns with a changed relationship to the rules of Teyvat. Meanwhile Mitya and the researchers complete Primordial Essence, a controlled conversion inspired by the Hallowing.",
+          "Anastasya orders the evacuation of civilians and the safe return of foreign researchers. The coalition prepares to use the Traveler’s blade as a vessel for Project Mistilteinn."),
+        section("The strike and the conversation",
+          "The coalition protects Anastasya while she channels Primordial Essence through Mistilteinn. The strike damages Celestia and its defense system. The Heavenly Principles explain that they halted the Hallowing and describe a New World as a threat to Teyvat.",
+          "Anastasya challenges the policy of destroying civilizations to prevent uncertain dangers. The Heavenly Principles acknowledge the power of her attack but remain alive. The encounter ends without resolving the nature or timing of the threat they foresee."),
+        section("The siblings and the aftermath",
+          "The Traveler meets their sibling in a space made by Asmoday. The sibling explains how the Loom of Fate and gathered memories produced the Atlas of the New World, and how the Ruler of Space helped provide a place for its Ley Lines.",
+          "The sibling promises to return when the new world is ready. Back in Snezhnaya, the Tsaritsa removes the Hilichurl curse and turns toward reconstruction. Small civilian trials of Primordial Essence are planned as a partial substitute for Kresnik Kristall.")
+      ], sources.act8, [sources.act7, sources.anastasya], ["Archon Quest Chapter VII, Act VIII", "Grief", "The Continuation of Fate", "Beneath the Pale Star’s Radiance"]),
+    record("lore-new-world-atlas", "The Atlas of the New World", "hidden-lore",
+      "The Atlas is the sibling’s work to give an alternate Khaenri’ah a future beyond the fate recorded in Teyvat.",
+      [
+        section("From memories to Ley Lines",
+          "In Act VIII the sibling explains that the Abyss Order completed the Loom of Fate, a device for weaving Ley Lines. Memories gathered from people served as material for the Atlas. The sibling says that Ley Lines alone could not create a world."),
+        section("A space for a new history",
+          "Asmoday, the Ruler of Space, offered to follow the sibling. Even after losing her connection to Celestia, she could create space for the new Ley Lines. She also helped the sibling borrow the power of Time so a history could unfold there.",
+          "The sibling hopes for a world where Khaenri’ah survives and follows a different fate. The Heavenly Principles perceive its birth as a threat. The quest does not settle what its inhabitants will choose or what form a future conflict might take.")
+      ], sources.act8, [], ["Archon Quest Chapter VII, Act VIII · The Continuation of Fate"])
+  );
+})(COREGG_LORE_DATA);
+
+// Existing official artwork for records without a local illustration.
+// Contextual images are identified in their descriptions.
+(function attachOfficialLoreArt(data) {
+  const wiki = "https://wiki.hoyolab.com/pc/genshin/entry/";
+  const art = {
+    "lore-eremites": ["dehya.png", 420, 720, "Dehya, a member of the Eremites", wiki + "4364"],
+    "lore-primordial-one": ["primordial.png", 840, 400, "Enkanomiya, contextual artwork for its ancient history", wiki + "5126"],
+    "lore-the-chasm": ["chasm.png", 1080, 390, "Official Perilous Trail story banner set in the Chasm", wiki + "2252"],
+    "teyvat-script": ["inscription.png", 256, 256, "Moongazer’s Engraving, an example of an ancient inscribed tablet", wiki + "10988"],
+    "the-seven": ["archons.jpg", 1920, 1080, "Buer in the story of the Dendro Archon", wiki + "7471"],
+    "quest-to-a-dawn-unstained": ["dawn.jpg", 1280, 720, "Anastasya in her official character teaser", "https://www.youtube.com/watch?v=fpeZjZp5KpE"],
+    "quest-the-world-she-loves": ["world-she-loves.jpg", 1280, 720, "Version 7.3 The World She Loves trailer artwork", "https://www.youtube.com/watch?v=v-8PXQzDsRg"],
+    "lore-new-world-atlas": ["travelers.jpg", 1280, 720, "The Traveler and sibling, contextual artwork for the Atlas", "https://www.youtube.com/watch?v=TAlKhARUcoY"]
+  };
+  for (const entry of data.entries) {
+    const item = art[entry.id];
+    if (!item) continue;
+    const [file, width, height, alt, sourceUrl] = item;
+    entry.image = { path: "lore-official-art/" + file, width, height, alt, credit: "HoYoverse / Genshin Impact · " + alt, sourceUrl };
+  }
+})(COREGG_LORE_DATA);
+
 if (typeof window !== "undefined") window.COREGG_LORE_DATA = COREGG_LORE_DATA;
 if (typeof module !== "undefined" && module.exports) module.exports = COREGG_LORE_DATA;

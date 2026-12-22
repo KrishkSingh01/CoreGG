@@ -50,10 +50,18 @@ function makePage(entry) {
     {"@type":"ListItem",position:4,name:entry.title,item:canonical}
   ] };
 
-  const guide = longFormGuides[entry.title];
+  const existingGuide = longFormGuides[entry.title];
+  const guide = entry.id === "snezhnaya" && existingGuide
+    ? existingGuide.slice(0, -1).map(section => ({
+        ...section,
+        paragraphs: section.paragraphs.map(paragraph => paragraph.includes("Chapter VII Acts I–VI are the released main-story material covered here")
+          ? "Chapter VII continues through Act VIII in Version 7.3. The earlier acts establish the political and historical setting for the Hallowing crisis and its resolution."
+          : paragraph)
+      })).concat(entry.sections.slice(-1))
+    : (entry.sections || existingGuide);
   let guideSections;
   if (guide && guide.length > 0) {
-    guideSections = guide;
+    guideSections = guide.concat(entry.latestSections || []);
   } else {
     const rawBody = Array.isArray(entry.body) ? entry.body : (entry.body ? [entry.body] : []);
     const summary = String(entry.summary || '').trim();

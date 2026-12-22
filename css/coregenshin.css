@@ -283,6 +283,8 @@
 
         .team-card { background: rgba(28,31,46,0.4); padding: 1rem; border-radius: 0.75rem; border: 1px solid rgba(204,165,116,0.1); box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: border-color 0.3s; margin-bottom: 1rem; }
         .team-card:hover { border-color: rgba(204,165,116,0.4); }
+        .team-note { margin: .75rem 0 0; color: var(--gi-textLight); font-size: .85rem; line-height: 1.55; }
+        .icon-circle > .fa-solid { color: var(--gi-goldBright, #e6c875); font-size: 1.35rem; }
         .team-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; border-bottom: 1px solid rgba(204,165,116,0.1); padding-bottom: 0.5rem; }
         .team-title { color: var(--gi-goldBright); font-weight: bold; font-family: 'Libre Baskerville', serif; font-size: 0.875rem; letter-spacing: 0.05em; text-transform: uppercase; }
         .team-badge { font-size: 0.625rem; font-weight: bold; padding: 0.25rem 0.5rem; border-radius: 0.25rem; border: 1px solid; display: inline-flex; align-items: center; gap: 0.3rem;}
@@ -503,6 +505,17 @@
         .materials-character-card[data-material-character="Columbina"] .materials-character-image { object-position:66% 48%; }
         .materials-character-card[data-material-character="Zibai"] .materials-character-image { object-position:72% 43%; }
         .materials-character-card[data-material-character="Linnea"] .materials-character-image { object-position:67% 32%; }
+        .materials-character-card[data-material-character="Anastasya"] .materials-character-image { object-position:55% 34%; }
+        .materials-character-card[data-material-character="Danica"] .materials-character-image { object-position:72% 42%; }
+        .materials-character-card:is([data-material-character="Anastasya"],[data-material-character="Danica"]) .materials-character-image {
+            object-fit:contain; object-position:center; filter:drop-shadow(0 5px 10px rgba(0,0,0,.25));
+        }
+        .materials-character-card[data-material-character="Anastasya"] .materials-character-art {
+            background:radial-gradient(ellipse at 50% 45%,#435f88,#17243e 65%,#111a2e);
+        }
+        .materials-character-card[data-material-character="Danica"] .materials-character-art {
+            background:radial-gradient(ellipse at 50% 45%,#514381,#242041 65%,#151a31);
+        }
         .materials-character-image[hidden] { display:none; }
         .materials-character-copy { position:relative; z-index:1; display:flex; flex:1; flex-direction:column; align-items:flex-start; gap:.42rem; padding:1rem 1.1rem 1.15rem; }
         .materials-character-copy .materials-banner-name { display:block; }
@@ -525,6 +538,40 @@
         .material-bubble-icon img[hidden] { display:none; }
         .material-icon-fallback[hidden] { display:none; }
         .material-bubble-count { position:absolute; right:-.18rem; bottom:-.12rem; min-width:1.4rem; padding:.1rem .24rem; border:1px solid rgba(255,255,255,.55); border-radius:999px; color:#151827; background:#f0d48e; font-size:.66rem; font-weight:1000; line-height:1.15; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,.4); }
+        .material-video-frame[data-character="danica"] .material-bubble {
+            border:1px solid rgba(176,202,255,.88);
+            border-radius:.28rem .9rem .28rem .9rem;
+            background:linear-gradient(145deg,rgba(65,77,111,.97),rgba(24,27,48,.98) 65%,rgba(65,50,94,.97));
+            box-shadow:0 4px 14px rgba(0,0,0,.5),0 0 12px rgba(145,125,255,.28),inset 0 0 10px rgba(163,185,255,.18);
+            animation-name:danicaMaterialIn,materialBubbleFloat;
+        }
+        .material-video-frame[data-character="danica"] .material-bubble::before {
+            content:""; position:absolute; inset:3px; border:1px solid rgba(180,200,255,.22);
+            border-radius:.14rem .65rem .14rem .65rem; pointer-events:none;
+        }
+        .material-video-frame[data-character="danica"] .material-bubble-icon { border-radius:.2rem .65rem; }
+        .material-video-frame[data-character="danica"] .material-bubble-count { background:#c8d4ff; border-radius:.25rem; }
+        @keyframes danicaMaterialIn { from { opacity:0; transform:translate(16px,8px) scale(.78); } to { opacity:1; transform:translate(0,0) scale(1); } }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble-field {
+            inset:0; width:100%; height:100%; max-width:none; transform:none; display:block;
+        }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble-field::before {
+            content:""; position:absolute; inset:17% 15%; border-left:1px solid rgba(205,178,255,.5);
+            border-right:1px solid rgba(205,178,255,.5);
+            mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent); pointer-events:none;
+        }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble {
+            position:absolute; top:var(--rail-position,50%); translate:-50% -50%;
+            width:clamp(30px,11%,64px); z-index:1;
+            background:linear-gradient(145deg,rgba(98,72,145,.96),rgba(35,25,64,.97) 65%,rgba(74,48,111,.96));
+            box-shadow:0 3px 12px rgba(0,0,0,.4),0 0 12px rgba(171,117,255,.38),inset 0 0 9px rgba(196,174,255,.2);
+            animation:danicaRailIn .45s cubic-bezier(.16,1,.3,1) both;
+            animation-delay:calc(var(--bubble-index,0) * 45ms);
+        }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble[data-side="left"] { left:15%; --rail-enter:-14px; }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble[data-side="right"] { left:85%; --rail-enter:14px; }
+        .material-video-frame[data-presentation-style="crossed-arms"] .material-bubble-count { background:#d1c1ff; }
+        @keyframes danicaRailIn { from { opacity:0; transform:translateX(var(--rail-enter,0)) scale(.75); } to { opacity:1; transform:translateX(0) scale(1); } }
         @keyframes materialBubbleIn { from { opacity:0; transform:translateY(16px) scale(.72); } to { opacity:1; transform:translateY(0) scale(1); } }
         @keyframes materialBubbleFloat { 0%,100% { translate:0 0; } 50% { translate:0 -4px; } }
         .material-presentation-status { min-height:2.7rem; padding:.7rem .8rem .1rem; color:rgba(227,216,200,.8); font-size:.82rem; line-height:1.5; text-align:center; }

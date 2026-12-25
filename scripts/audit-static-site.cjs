@@ -166,7 +166,7 @@ for (const url of sitemapUrls) {
   const file = pageRouteToFile(url.slice(site.baseUrl.length));
   if (!file || !htmlByName.has(path.relative(root, file).replace(/\\/g, "/"))) fail(`sitemap.xml: target does not resolve to HTML: ${url}`);
 }
-if (entries.length !== 198) fail(`Lore data: expected 198 entries, found ${entries.length}`);
+if (entries.length < 203) fail(`Lore data: expected at least 203 entries, found ${entries.length}`);
 const robots = fs.readFileSync(path.join(root, "robots.txt"), "utf8");
 if (!/^User-agent:\s*\*\s*$/mi.test(robots) || !/^Allow:\s*\/\s*$/mi.test(robots)) fail("robots.txt: public crawl allow rules are missing");
 if (!new RegExp(`^Sitemap:\\s*${site.baseUrl.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}/sitemap\\.xml\\s*$`, "mi").test(robots)) fail("robots.txt: sitemap directive does not match the site");

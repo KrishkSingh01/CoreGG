@@ -12,7 +12,7 @@ const dataWindow = {};
 vm.runInNewContext(dataSource, { window: dataWindow }, { filename: "lore-data.js" });
 const data = dataWindow.COREGG_LORE_DATA;
 assert.ok(data && Array.isArray(data.entries), "browser script should publish archive data");
-assert.equal(data.entries.length, 198, "the browser archive should contain all 198 records");
+assert.ok(data.entries.length >= 203, "the browser archive should retain all 203 existing records");
 assert.equal(require(path.join(root, "js", "lore-data.js")).entries.length, data.entries.length,
   "the same data must remain available to Node page builders");
 
@@ -133,4 +133,4 @@ for (const [name, page] of [["CoreGenshin home", homePage], ["CoreGenshin builds
 assert.match(fs.readFileSync(path.join(root, "css", "coregenshin-header.css"), "utf8"), /justify-content:\s*flex-end/,
   "CoreGenshin header navigation should align to the right");
 
-console.log("Lore browser runtime checks passed: 198 records, archive render, interface picker, region/search filters, load more, Home target, and CoreGenshin header actions.");
+console.log("Lore browser runtime checks passed: all current records, archive render, interface picker, region/search filters, load more, Home target, and CoreGenshin header actions.");

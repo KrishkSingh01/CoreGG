@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Google Search Console submission steps:
-1. Select the https://coregg.pages.dev/ property in Google Search Console.
-2. Open Indexing > Sitemaps.
-3. Enter sitemap.xml and click Submit.
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://coregg.pages.dev/</loc>
@@ -30,26 +25,26 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/minecraft/bedrock-archive</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://coregg.pages.dev/minecraft/bedrock-archive/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/minecraft/java-archive</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://coregg.pages.dev/minecraft/java-archive/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://coregg.pages.dev/coreminecraft</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coregg.pages.dev/coreminecraftbedrock</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -66,1219 +61,1219 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/irminsul.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/irminsul</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-descender.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-descender</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/fatui.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/fatui</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/snezhnaya.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/snezhnaya</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/song-of-the-welkin-moon.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/song-of-the-welkin-moon</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/the-seven.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/the-seven</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-04/lore-anastasya.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-anastasya</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-04/lore-danica.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-danica</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-04/lore-new-world-atlas.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-04/lore-new-world-atlas</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-04/quest-the-world-she-loves.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-04/quest-the-world-she-loves</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-04/quest-to-a-dawn-unstained.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-04/quest-to-a-dawn-unstained</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/before-sun-and-moon.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/before-sun-and-moon</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-1000-years-of-loneliness.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-1000-years-of-loneliness</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-brief-history-of-the-pale-starborn.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-brief-history-of-the-pale-starborn</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-drunkards-tale.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-drunkards-tale</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-legend-of-sword.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-legend-of-sword</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-nameless-adventurers-notes.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-nameless-adventurers-notes</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-preliminary-study-of-sangonomiya-folk-belief.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-preliminary-study-of-sangonomiya-folk-belief</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-a-thousand-nights.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-a-thousand-nights</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-along-with-divinity-prologue.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-along-with-divinity-prologue</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-an-ode-to-khvarena.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-an-ode-to-khvarena</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-i.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-i</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-ii.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-ii</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-iii.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-ancient-investigation-journal-part-iii</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-anecdota-septentrionalis.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-anecdota-septentrionalis</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-ballads-of-the-squire.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-ballads-of-the-squire</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-belyi-and-chernyi.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-belyi-and-chernyi</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-biography-of-gunnhildr.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-biography-of-gunnhildr</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-breeze-amidst-the-forest.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-breeze-amidst-the-forest</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-conch-echoes.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-conch-echoes</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-customs-of-liyue.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-customs-of-liyue</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-debates-on-the-viceroy-of-the-east.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-debates-on-the-viceroy-of-the-east</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-diary-of-roald-the-adventurer.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-diary-of-roald-the-adventurer</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-draft-hilichurl-ballads.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-draft-hilichurl-ballads</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-dreams-of-the-ancient-capital.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-dreams-of-the-ancient-capital</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-fables-de-fontaine.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-fables-de-fontaine</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-fires-of-autumn-twilight.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-fires-of-autumn-twilight</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-first-apprentice-of-guhua.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-first-apprentice-of-guhua</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-flowers-for-princess-fischl.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-flowers-for-princess-fischl</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-general-history-of-snezhnaya-supplement.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-general-history-of-snezhnaya</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-general-history-of-snezhnaya.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-general-history-of-snezhnaya-supplement</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-gliding-instruction-manual.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-gliding-instruction-manual</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-glimpses-of-mysterious-inazuma.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-glimpses-of-mysterious-inazuma</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-handy-handbook-of-hilichurlian.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-handy-handbook-of-hilichurlian</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-heart-of-clear-springs.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-heart-of-clear-springs</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-heart-of-the-abyssal-beast.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-heart-of-the-abyssal-beast</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-hearts-desire.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-hearts-desire</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-hex-hound.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-hex-hound</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-hilichurl-ballad-selection.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-hilichurl-ballad-selection</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-hilichurl-cultural-customs.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-hilichurl-cultural-customs</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-history-of-kings-and-clans-prologue.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-history-of-kings-and-clans-prologue</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-humor-from-tianheng.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-humor-from-tianheng</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-hymns-of-the-far-north.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-hymns-of-the-far-north</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/book-of-mountains-and-seas.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/book-of-mountains-and-seas</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/celestia-unanswered-questions.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/celestia-unanswered-questions</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/fontaine.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/fontaine</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/inazuma.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/inazuma</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/khaenriah.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/khaenriah</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-abyss-order.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-abyss-order</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-albedo.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-albedo</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-alice.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-alice</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-dainsleif.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-dainsleif</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-decarabian.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-decarabian</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-dragonspine.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-dragonspine</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-enkanomiya.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-enkanomiya</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-eremites.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-eremites</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-four-shades.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-four-shades</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-frostmoon-scions.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-frostmoon-scions</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-furina.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-furina</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-guizhong.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-guizhong</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-gurabad.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-gurabad</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-hexenzirkel.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-hexenzirkel</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-hilichurlian.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-hilichurlian</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-incandescent-ode-of-resurrection.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-incandescent-ode-of-resurrection</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-01/lore-istaroth.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-01/lore-istaroth</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-king-of-invokations-book.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-king-of-invokations-book</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-knights-of-favonius-handbook-5th-edition.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-knights-of-favonius-handbook-5th-edition</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-kompore-the-cunning.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-kompore-the-cunning</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-la-chanson-derinnyes.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-la-chanson-derinnyes</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-legend-of-the-lone-sword.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-legend-of-the-lone-sword</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-legend-of-the-shattered-halberd.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-legend-of-the-shattered-halberd</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-lets-go-dodoco.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-lets-go-dodoco</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-linlings-anthology-of-selected-poetry.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-linlings-anthology-of-selected-poetry</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-lost-adventure-notebook.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-lost-adventure-notebook</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-maawe-and-monetoo.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-maawe-and-monetoo</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-meadow-of-gems.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-meadow-of-gems</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-men-of-lithin.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-men-of-lithin</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-moongazers-engraving.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-moongazers-engraving</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-moonlit-bamboo-forest.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-moonlit-bamboo-forest</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-mountainous-miscellany.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-mountainous-miscellany</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-mt-lingmeng-gossip.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-mt-lingmeng-gossip</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-new-chronicles-of-the-six-kitsune.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-new-chronicles-of-the-six-kitsune</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-night-murmurs-from-the-far-border.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-night-murmurs-from-the-far-border</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-onibudou.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-onibudou</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-perinheri.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-perinheri</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-i.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-i</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-ii.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-ii</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-iii.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-pharmacists-notebook-iii</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-polestar-ballet-anthology.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-polestar-ballet-anthology</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-pretty-please-kitsune-guuji.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-pretty-please-kitsune-guuji</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-princess-mina-of-the-fallen-nation.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-princess-mina-of-the-fallen-nation</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-ragged-notebook-bygones-times-like-dust-passing.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-ragged-notebook-bygones-times-like-dust-passing</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-ragged-notebook-time-and-wind.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-ragged-notebook-time-and-wind</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-rangi-nuis-end.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-rangi-nuis-end</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-a-changing-village.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-a-changing-village</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-hanan-pacha.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-hanan-pacha</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-jueyun.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-jueyun</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-the-gallant.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-records-of-the-gallant</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-rex-incognito.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-rex-incognito</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-robben-versus-chesterton-iridescent-brooch.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-robben-versus-chesterton-iridescent-brooch</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-sacred-sakura-cleansing-summary.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-sacred-sakura-cleansing-summary</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-sangonomiya-chronicles.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-sangonomiya-chronicles</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/book-scroll-of-streaming-song.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/book-scroll-of-streaming-song</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/decarabian-old-mondstadt.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/decarabian-old-mondstadt</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/knights-of-favonius.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/knights-of-favonius</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/liyue.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/liyue</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-king-deshret-and-the-three-magi.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-king-deshret</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-king-deshret.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-king-deshret-and-the-three-magi</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-ley-line.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-ley-line</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-mare-jivari.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-mare-jivari</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-masquerade-of-the-guilty.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-masquerade-of-the-guilty</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-nabu-malikata.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-nabu-malikata</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-narzissenkreuz-ordo.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-narzissenkreuz-ordo</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-neuvillette.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-neuvillette</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-nibelung.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-nibelung</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-omnipresence-over-mortals.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-omnipresence-over-mortals</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-orobashi.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-orobashi</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-pari.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-pari</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-primordial-one.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-primordial-one</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-rhinedottir.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-rhinedottir</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-sal-vindagnyr.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-sal-vindagnyr</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/lore-seelie.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/lore-seelie</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/mondstadt.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/mondstadt</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/nahida-kusanali.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/nahida-kusanali</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/natlan.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/natlan</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/nod-krai.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/nod-krai</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/paimon-origin-theories.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/paimon-origin-theories</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/prologue-song-of-dragon-and-freedom.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/prologue-song-of-dragon-and-freedom</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/raiden-ei.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/raiden-ei</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/remuria.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/remuria</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-02/saurians.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-02/saurians</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-shogun-almighty-reborn-as-raiden-with-unlimited-power.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-shogun-almighty-reborn-as-raiden-with-unlimited-power</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-someones-diary.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-someones-diary</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-somewhat-aged-copy-of-tequil-the-brave.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-somewhat-aged-copy-of-tequil-the-brave</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-spanking-new-copy-of-tequil-the-brave.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-spanking-new-copy-of-tequil-the-brave</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-springs-of-hidden-jade.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-springs-of-hidden-jade</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-stone-tablet-compilations-vol-i.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-stone-tablet-compilations-vol-i</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-string-of-pearls.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-string-of-pearls</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-sundjattas-first-foray.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-sundjattas-first-foray</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-carried-by-the-northwind.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-carried-by-the-northwind</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-from-the-waves.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-from-the-waves</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-of-a-snow-winged-goose.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-tales-of-a-snow-winged-goose</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-teyvat-travel-guide.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-teyvat-travel-guide</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-boar-princess.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-boar-princess</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-byakuyakoku-collection.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-byakuyakoku-collection</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-fall-of-the-faded-castle.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-fall-of-the-faded-castle</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-feline-firm.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-feline-firm</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-folio-of-foliage.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-folio-of-foliage</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-fox-in-the-dandelion-sea.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-fox-in-the-dandelion-sea</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-headless-coquitao.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-headless-coquitao</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-history-of-the-decline-and-fall-of-remuria.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-history-of-the-decline-and-fall-of-remuria</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-lay-of-al-ahmar.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-lay-of-al-ahmar</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-legend-of-vennessa.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-legend-of-vennessa</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-legends-of-reed-miller-thief-extraordinaire.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-legends-of-reed-miller-thief-extraordinaire</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-life-of-mouun-the-shrine-maiden.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-life-of-mouun-the-shrine-maiden</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-little-witch-and-the-undying-fire.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-little-witch-and-the-undying-fire</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-mondstadt-tower.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-mondstadt-tower</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-saga-of-hamavaran.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-saga-of-hamavaran</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-serpent-and-drakes-of-tokoyokoku.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-serpent-and-drakes-of-tokoyokoku</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-shepherd-and-the-magic-bottle.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-shepherd-and-the-magic-bottle</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-kuntur.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-kuntur</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-qoyllor-and-ukuku.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-qoyllor-and-ukuku</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-shiruyeh-and-shirin.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-tale-of-shiruyeh-and-shirin</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-two-musketeers.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-two-musketeers</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-the-volcano-lord-and-the-shadow-pins.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-the-volcano-lord-and-the-shadow-pins</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-thick-notebook.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-thick-notebook</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-time-trekker.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-time-trekker</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-toki-alley-tales.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-toki-alley-tales</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-treasured-tales-of-the-chouken-shinkageuchi.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-treasured-tales-of-the-chouken-shinkageuchi</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-veras-melancholy.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-veras-melancholy</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-verses-of-equilibrium.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-verses-of-equilibrium</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-wind-courage-and-wings-book.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-wind-courage-and-wings-book</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/book-yakshas-the-guardian-adepti.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/book-yakshas-the-guardian-adepti</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/gnoses.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/gnoses</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/guili-assembly.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/guili-assembly</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/liyue-qixing.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/liyue-qixing</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-sword-of-narzissenkreuz.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-sword-of-narzissenkreuz</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-the-chasm.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-the-chasm</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-the-immovable-god-and-the-eternal-euthymia.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-the-immovable-god-and-the-eternal-euthymia</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-truth-amongst-the-pages-of-purana.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-truth-amongst-the-pages-of-purana</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-tsurumi-island.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-tsurumi-island</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-vishap.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-vishap</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/lore-yaksha.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/lore-yaksha</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/melusines.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/melusines</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/pale-princess-six-pygmies.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/pale-princess-six-pygmies</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/skyfrost-nail.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/skyfrost-nail</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/sumeru-akademiya.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/sumeru</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/sumeru.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/sumeru-akademiya</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/teyvat-script.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/teyvat</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/teyvat.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/teyvat-script</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/three-moons.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/three-moons</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/venti-barbatos.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/venti-barbatos</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://coregg.pages.dev/lore-entries-03/zhongli-morax.html</loc>
+    <loc>https://coregg.pages.dev/lore-entries-03/zhongli-morax</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
